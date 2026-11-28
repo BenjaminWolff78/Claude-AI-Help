@@ -14,7 +14,7 @@
 //    the chalk menu board (BATTERY BABYSITTER), pendant lamps.
 // Controls (pose c.*): bDoor 0..1 (bunkhouse door), therm (deg F on the porch thermometer), frost 0..1 (rime on the trucks and
 //  the thermometer glass), snow 0..1 (falling snow), fog 0..1 (ice fog), lotBat 0/1 + lbX/lbY/lbZ/lbYaw (the hero's battery in
-//  the lot), lbSteam 0..1, lbCut 0..1, lbGlow 0..1 (the cutaway), carHood 0..1, carRun 0..1 (headlights + exhaust), clamps 0/1,
+//  the lot), lbSteam 0..1, lbCut 0..1, lbGlow 0..1 (the cutaway), carHood 0..1, carRun 0..1 (headlights + exhaust), carNose 0..1 (the car's nose slides down: S20 cutaway), clamps 0/1,
 //  giant: gtX/gtZ/gtYaw/gtDist/gtHood/gtDip/gtRun, crewRun0..2 0..1, crewHood 0..1, cables 0..1 (the jump-start chain),
 //  bunkBat 0/1 + bbX/bbY/bbZ/bbYaw (the battery in the bunkhouse), blkA/blkB/blkLift (the blanket on bunk A, local z from its
 //  centre), cap 0/1 (knit cap on the battery), pillowB 0/1, bag 0/1 (the hero's sleeping bag on the floor), fbat 0/1 +
@@ -38,7 +38,7 @@ export const CP = {
   TRAY_W: [0.46, 0.56, 5.7] as V3, HERO_HOOD: [0.28, 0, 5.4] as V3, YARD: [-1.6, 0, 12.2] as V3, MESS_Z: 19, GDIP: [4.29, 1.203, 5.73] as V3, GTRAY: [3.99, 1.1, 5.47] as V3, GPOST_R: [4.1, 1.38, 5.4] as V3, GPOST_B: [3.88, 1.38, 5.4] as V3,
   BX: 100, BUNK_A: [96.95, 0, -0.9] as V3, MAT_LO: 0.5, MAT_HI: 1.62, BUNK_B: [96.95, 0, -3.3] as V3, BUNK_F: [103.05, 0, -0.9] as V3, BUNK_E: [103.05, 0, 1.75] as V3,
   STOVE: [99.3, 0, -3.85] as V3, TABLE_B: [100.5, 0, 1.75] as V3,
-  MX: 200, T1Z: -0.5, T2Z: 2.3, TT: 0.76, BENCH: 0.45, COUNTER: [200, 0, -3.1] as V3, CT: 0.98, FRIDGE: [205.7, 0, -3.35] as V3, BOARD: [196.4, 1.95, -3.94] as V3, HONEY_STACK: [204.62, 1.02, -2.95] as V3, COOK: [204.98, 0, -3.28] as V3,
+  MX: 200, T1Z: -0.5, T2Z: 2.3, TT: 0.76, BENCH: 0.45, COUNTER: [200, 0, -3.1] as V3, CT: 0.98, FRIDGE: [205.7, 0, -3.35] as V3, BOARD: [196.4, 1.95, -3.94] as V3, HONEY_STACK: [204.62, 1.02, -2.95] as V3, COOK: [204.95, 0, -2.56] as V3,   /* review r1: the cook stood inside the counter block (only his head showed); now in front of it */
 };
 /** seats for the guard (G9): [x, y(top), z, half width x, half depth z] */
 export const CAMP_SEATS: [number, number, number, number, number][] = [];
@@ -350,7 +350,8 @@ export const camp = (): SetDef => {
   const bunkBat = carBattery({ key: "bunk" }); root.add(bunkBat.g);
   const cap = knitCap(0.075); root.add(cap); cap.visible = false;
   const fBat = carBattery({ truck: true, key: "fbunk" }); root.add(fBat.g); fBat.g.visible = false;
-  const bag = new THREE.Mesh(new THREE.CapsuleGeometry(0.28, 1.4, 6, 14), std("#3f6a3a", 0.85)); bag.rotation.x = Math.PI / 2; bag.scale.set(1, 1, 0.5); bag.castShadow = true; bag.receiveShadow = true; add(bag, [97.95, 0.15, -0.95]); bag.visible = false;
+  // review r1: the bag lies along the hero's lying card in S8 (soles at [99.3, -1.3], head toward screen-left), feet to shoulders
+  const bag = new THREE.Mesh(new THREE.CapsuleGeometry(0.26, 0.85, 6, 14), std("#3f6a3a", 0.85)); bag.castShadow = true; bag.receiveShadow = true; add(bag, [98.72, 0.15, -1.52]); bag.rotation.set(0, -0.354, Math.PI / 2); bag.scale.set(0.55, 1, 1); bag.visible = false;
   // the chalk tally on bunk A's foot post (room side): I / II / III
   const tallySign = new LiveSign(0.09, 0.3, (g, v, W, H) => { g.clearRect(0, 0, W, H); g.fillStyle = "rgba(0,0,0,0)"; g.fillRect(0, 0, W, H); const n = Number(v); g.strokeStyle = "rgba(245,242,232,0.95)"; g.lineWidth = W * 0.14; g.lineCap = "round"; for (let i = 0; i < n; i++) { const x = W * (0.22 + 0.28 * i); g.beginPath(); g.moveTo(x, H * 0.1); g.lineTo(x + W * 0.03, H * 0.9); g.stroke(); } }, { px: 96, frame: "#8a5a36" });
   ((tallySign.mesh.material as THREE.MeshStandardMaterial[])[4]).transparent = true;
@@ -445,8 +446,9 @@ export const camp = (): SetDef => {
     { const run = c.gtRun ?? 0, yaw = giant.g.rotation.y, bx = giant.g.position.x + Math.sin(yaw) * -3.4 * CP.GK + Math.cos(yaw) * 0.6, bz = giant.g.position.z + Math.cos(yaw) * -3.4 * CP.GK - Math.sin(yaw) * 0.6;
       gPuffs.forEach((s, k) => { const a = ((t * 1.2 + k / 6) % 1); s.position.set(bx - Math.sin(yaw) * a * 1.2, 0.45 + a * 0.7, bz - Math.cos(yaw) * a * 1.2); s.scale.set(0.4 + 1.2 * a, (0.4 + 1.2 * a) * 0.7, 1); (s.material as THREE.SpriteMaterial).opacity = (run + (c.gtCough ?? 0) * 2) * 0.45 * (1 - a); }); }
     // the hero's car: hood, headlights, exhaust, cutaway, the key
-    car.set({ t, bob: c.carRun ?? 0, hood: c.carHood ?? 0, cut: c.carCut ?? 0, clamps: c.clamps ?? 1 });
-    { const on = cl(c.carRun ?? 0); headM.color.setRGB(0.33 + 2.2 * on, 0.31 + 2.1 * on, 0.28 + 1.8 * on); headG.forEach((g) => { g.visible = on > 0.05; (g.material as THREE.SpriteMaterial).opacity = on; });
+    car.set({ t, bob: c.carRun ?? 0, hood: c.carHood ?? 0, cut: c.carCut ?? 0, clamps: c.clamps ?? 1, nose: c.carNose ?? 0 });
+    { const nz = cl(c.carNose ?? 0), ne = nz * nz * (3 - 2 * nz); heads.forEach((h) => { h.position.y = 0.78 - ne * 0.95; h.visible = nz < 0.98; });   // p15 S20: the lamp faces ride down with the nose
+      const on = cl(c.carRun ?? 0), lo = on * (1 - nz); headM.color.setRGB(0.33 + 2.2 * lo, 0.31 + 2.1 * lo, 0.28 + 1.8 * lo); headG.forEach((g) => { g.visible = lo > 0.05; (g.material as THREE.SpriteMaterial).opacity = lo; });
       carPuffs.forEach((s, k) => { const a = ((t * 1.1 + k / 6) % 1); s.position.set(CP.CAR[0] - 0.5 + a * 0.2, 0.32 + a * 0.6, CP.CAR[2] + 2.15 + a * 1.1); s.scale.set(0.3 + a * 1.2, (0.3 + a * 1.2) * 0.7, 1); (s.material as THREE.SpriteMaterial).opacity = on * 0.55 * (1 - a); });
       key.rotation.z = (c.keyTurn ?? 0) * 0.9; key.rotation.x = 0.15 * Math.sin(t * 4) * (0.2 + on); }
     // the hero's battery in the lot

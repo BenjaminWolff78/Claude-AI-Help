@@ -20,3 +20,14 @@
 - Step 7 sound: audio/sfx_make15.py (43 original synthesized effects + beds, the p14 stinger copied), compose15.py (G-major
   folk-rag, music15.wav), cues15.py -> cues15.json, mix.py -> mix15.wav: -14.31 LUFS, TP -1.25, music -15/-18 LU,
   mix_check OK (WARN: quote 1 pitch +19%).
+- Step 8 render (Nov 28 ~10:01-12:00): 25 chunks, blank scan 0 bad, sharpness 0.661, seam check: c_1600 FAIL (foreman facing snap).
+- Step 9 review round 1 (1-fps sheets + pop scan, work/review1, work/popscan.py): fixed
+  S6 camera inside the foreman's bunk (mattress filled 0.5 s, hero tiny) -> hand-set c6a, one kneel beat, slow push (chalk walk dropped);
+  S8 lying hero stood upright (mode lie needs roll +90) -> rolled card on the floor in the bag (bag moved in camp.ts), zoom-out pan;
+  S20 headlamp hid the battery cutaway -> new car "nose" cutaway (cabincar.ts nose, camp.ts carNose) + camera above the bumper;
+  S21 cook stood inside the counter -> CP.COOK in front of it, explicit camera, turn blended; S22 too close (hero cut) -> wider,
+  foreman waits off-screen; S23 facing snap at 1600 blended. Dump made roll-aware (camdump/dump_v3.ts headPt).
+  Gates after: previz_guard 0 FAIL 5 WARN (guard21), rule_audit 7 PASS (audit21). Re-render 8 chunks (old in out/chunks15_v1).
+- Step 9 (cont.): S22 lens DOF_FS (2 more chunks), chalk SFX cue removed (mix15 differs only 13.2-13.5 s); final mux 1965 frames,
+  -14.3 LUFS / TP -1.2; still_check final 0 FAIL; mix_check final 0 FAIL (1 WARN quote pitch); sharpness final 0.639 (chunk 0 0.661).
+- Step 10: delivered (final/final_checks.md, cover at 1.6 s). Old chunks kept in app/out/chunks15_v1, _v2.

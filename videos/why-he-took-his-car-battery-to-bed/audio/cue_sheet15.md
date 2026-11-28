@@ -10,7 +10,6 @@
 | 11.00 | the foreman laughs after his line |  | laugh_foreman | -0.30 |
 | 11.15 | the door swings open; the hero squeezes in |  | door_creak | +0.00 |
 | 12.10 | bed: bunkhouse, nights one to three until 18.30 s |  | amb_bunk | stereo |
-| 13.15 | one chalk mark on the bunk post |  | chalk | -0.30 |
 | 13.75 | night two: the blanket flaps over the battery |  | blanket_flap | +0.00 |
 | 17.35 | the bunkmates giggle at him on the floor |  | giggle | -0.30 |
 | 18.30 | bed: mess hall at breakfast until 23.10 s |  | amb_mess | stereo |
@@ -56,4 +55,4 @@
 | 63.25 | he lays it on his pillow |  | battery_thump | +0.20 |
 | 63.45 | and pulls the blanket up |  | blanket_tuck | +0.20 |
 | 64.04 | FINAL HIT on 'bed': the bunk legs snap, the bunk crashes down | the music stops dead on the hit | final_hit | +0.00 |
-43 effects, 12 beds, 1 stinger
+42 effects, 12 beds, 1 stinger

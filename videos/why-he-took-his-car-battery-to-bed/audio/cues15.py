@@ -15,7 +15,6 @@ FX = [  # (t, sfx, pan, gain_db, what happens, music)
     (9.30, "slurp", -0.30, -3, "the foreman slurps his coffee on the porch", ""),
     (11.00, "laugh_foreman", -0.30, -2, "the foreman laughs after his line", ""),
     (11.15, "door_creak", 0.00, -3, "the door swings open; the hero squeezes in", ""),
-    (13.15, "chalk", -0.30, -4, "one chalk mark on the bunk post", ""),
     (13.75, "blanket_flap", 0.00, -2, "night two: the blanket flaps over the battery", ""),
     (17.35, "giggle", -0.30, -3, "the bunkmates giggle at him on the floor", ""),
     (19.30, "laugh_room", 0.00, -1, "the mess hall laughs and points", "a shaker joins"),

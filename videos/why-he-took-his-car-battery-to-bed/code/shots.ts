@@ -808,6 +808,7 @@ const CTL15 = (f: number): Ctl => {
   // the hero's battery in the lot (default: in his car's tray); shots that carry it override lb*
   c.lotBat = 1; c.lbX = CP.TRAY_W[0]; c.lbY = CP.TRAY_W[1]; c.lbZ = CP.TRAY_W[2]; c.lbYaw = Math.PI;
   c.lbSteam = f >= 1122 && f < 1305 ? 1 : f >= 1305 && f < 1392 ? 0.5 : 0;
+  c.carNose = f >= 1305 && f < 1392 ? sm(f, 1312, 1336) : 0;
   c.lbCut = f >= 1305 && f < 1392 ? sm(f, 1318, 1346) : 0; c.lbGlow = f >= 1305 && f < 1392 ? sm(f, 1330, 1352) : 0;
   c.carHood = (f >= 693 && f < 840) || (f >= 1122 && f < 1845) ? 1 : 0;
   c.carRun = f >= 75 && f < 150 ? sm(f, 99, 104) : f >= 1254 && f < 1845 ? (f < 1268 ? 0 : sm(f, 1268, 1274)) : 0;
@@ -985,16 +986,16 @@ lens(273, DOF_MS);
 
 // ================================================= S6 (363-411) dissolve "Night one, it sleeps by the stove.": the battery on the floor
 // by the glowing stove; the hero crouched beside it warming his hands; then he chalks one mark on his bunk's head post.
-const H6: V3 = [98.15, 0, -2.42], H6b: V3 = [97.64, 0, -2.02], POST: V3 = [97.43, 1.05, -1.9];
-const c6 = FIT([body(H6, 0.1, 1.8, 0.3), body([98.6, 0, -3.0], 0, 0.3, 0.2), body([99.3, 0, -3.85], 0.2, 1.0, 0.3), body(POST, -0.1, 0.25, 0.08)], 72, 8, 50, 0.84, 0, 0, ROOM_BUNK);
-SHOT_CAMS[6] = () => [K(363, F(() => c6, 363, 0.0018), 1, true)];
+const H6: V3 = [98.15, 0, -2.42];
+// review r1: the old FIT camera backed into the foreman's bunk (a mattress filled the first half second, a bed rail crossed
+// the frame and the hero was tiny); now two hand-set framings from the aisle: the hero kneeling by the battery with the stove
+// glowing behind, then a pan left with him to his bunk's head post for the chalk mark.
+const c6a = cam3([98.0, 1.2, 0.05], [98.48, 0.55, -2.95], 48);
+SHOT_CAMS[6] = () => [K(363, F(() => c6a, 363, 0.0011), 1, true)];   // review r1: one slow push; the chalk walk dropped (the pan lost him for 10 frames)
 SHOT_ACTS[6] = (f, s) => {
-  const st = walkS(6, s, HERO, [H6, H6b], f, 384, 396), P = st.p, fc = st.moving ? st.facing : faceAt(6, s, f, P, f < 386 ? [99.3, 0.6, -3.8] : POST);
-  const chalk = f >= 394 && f < 404 ? bump((f - 394) / 10) : 0;
-  const warm = f < 386 ? { armR: ARMS.palmR, armL: ARMS.palmL, armRFront: true, armLFront: true, propR: "chalk" }
-    : f < 396 ? { armR: AR.hipR, armL: AR.hipL, propR: "chalk" } : { armR: armTo(6, s, f, P, [POST[0] + 0.05, POST[1] + 0.12 - 0.2 * chalk, POST[2] + 0.02], 1, fc, 1, "stand", 10, 80), armRFront: true, propR: "chalk", armL: AR.hipL };
-  const o = flow(f, [[363, { expr: "calm", facing: fc, mode: "kneel", kneelK: 0.85 }], [384, { expr: "calm", facing: fc, mode: "kneel", kneelK: 0 }, 10], [396, { expr: "smile_closed", facing: fc }, 6]]);
-  return { cast: [C(HERO, P, { ...o, ...warm, ...(st.moving ? { ...st.o, mode: "stride" } : {}) } as FigOpts)], subj: HERO, focus: [98.4, 0.6, -2.7], ctl: CTL15(f) };
+  const P = H6, fc = faceAt(6, s, f, P, [99.3, 0.6, -3.8]);
+  const o = flow(f, [[363, { expr: "calm", facing: fc, mode: "kneel", kneelK: 0.85 }], [396, { expr: "smile_closed", facing: fc, mode: "kneel", kneelK: 0.85, tilt: 4 }, 8]]);
+  return { cast: [C(HERO, P, { ...o, armR: ARMS.palmR, armL: ARMS.palmL, armRFront: true, armLFront: true } as FigOpts)], subj: HERO, focus: [98.4, 0.6, -2.7], ctl: CTL15(f) };
 };
 lens(363, DOF_MS);
 
@@ -1016,13 +1017,15 @@ lens(411, DOF_INSERT);
 // ================================================= S8 (459-549) dissolve "Night three, it gets his pillow, and he sleeps on the floor.":
 // the battery on his pillow under the blanket with a little knit cap; tilt down to the hero curled on the floor in a sleeping
 // bag; on "floor" the bunkmates lean out over the top bunk behind, giggling.
-const H8: V3 = [97.95, 0.12, -1.62];
-const c8a = cam3([98.95, 1.55, 0.95], [97.3, 0.82, -1.68], 54), c8b = cam3([98.95, 1.5, 0.95], [97.45, 0.68, -1.75], 54);
-SHOT_CAMS[8] = () => [K(459, glideTo(still(c8a), 466, F(() => c8b, 500, 0.0012), 500), 1, true)];
+// review r1: mode "lie" needs the card rolled (roll +90 deg: soles on the mark, head ~1.7 m to screen-left); without it the
+// hero stood upright on the bag. He now lies on the floor beside his bunk, head toward its pillow end, in the sleeping bag
+// (camp.ts lays the bag along the same line), and the camera pulls back from the battery on his pillow to show both.
+const H8: V3 = [99.3, 0.12, -1.3], HEAD8: V3 = [97.75, 0.32, -1.86];
+const c8a = cam3([97.85, 1.75, 2.7], [96.98, 0.72, -1.66], 32), c8b = cam3([97.8, 1.78, 2.75], [98.02, 0.47, -1.48], 61);   // from one spot: tight on the pillow, then a slow zoom-out and pan
+SHOT_CAMS[8] = () => [K(459, glideTo(still(c8a), 464, F(() => c8b, 512, 0.0012), 512), 1, true)];
 SHOT_ACTS[8] = (f, s) => {
-  const fc = faceAt(8, s, f, H8, [97.0, 0.7, -1.6]);
-  return { cast: [C(HERO, H8, { expr: f < 528 ? "sleep" : "smile_closed", facing: fc, mode: "lie", legsUp: 0, phase: f / 40 } as FigOpts), ...bunkmates(8, s, f, 516, true)],
-    subj: f < 500 ? null : HERO, focus: f < 500 ? [96.95, 0.75, -1.56] : HD(HERO, H8), ctl: CTL15(f), fx: f >= 466 ? zzz([H8[0] + 0.25, 0.75, H8[2] + 0.1], f) : [],
+  return { cast: [C(HERO, H8, { expr: f < 528 ? "sleep" : "smile_closed", facing: 1, mode: "lie", legsUp: 0, phase: f / 40 } as FigOpts, { roll: Math.PI / 2 }), ...bunkmates(8, s, f, 516, true)],
+    subj: f < 500 ? null : HERO, focus: f < 500 ? [96.95, 0.75, -1.56] : HEAD8, ctl: CTL15(f), fx: f >= 466 ? zzz([HEAD8[0] + 0.1, 0.72, HEAD8[2] + 0.1], f) : [],
     qa: { seats: SEAT_BUNKS } } as Act;
 };
 lens(459, DOF_MS);
@@ -1233,7 +1236,9 @@ KICKS.push([1270 / 30, 0.05]);
 // ================================================= S20 (1305-1392) CUT "You see, a battery makes power with a chemical reaction,": the
 // camera pushes into the running engine bay; the battery case slices open: plates in acid with the reaction streaming bright
 // between them; the hero leans in over the fender, watching.
-const c20a = cam3([0.82, 1.18, 4.42], [0.46, 0.66, 5.87], 42), c20b = cam3([0.56, 0.86, 5.08], [0.46, 0.66, 5.7], 36);
+// review r1: the old push ended low in front of the grille, so the headlamp hid the battery; now the car's nose slides down
+// (carNose, with the case's front wall) and the camera pushes in on the open cells from above the bumper line.
+const c20a = cam3([0.6, 1.5, 3.75], [0.42, 0.74, 5.6], 42), c20b = cam3([0.5, 1.02, 4.72], [0.46, 0.69, 5.62], 36);
 SHOT_CAMS[20] = () => [K(1305, glideTo(still(c20a), 1305, still(c20b), 1362), 1, true), K(1362, F(() => c20b, 1362, 0.0008), 1)];
 SHOT_ACTS[20] = (f, s) => {
   const P: V3 = [-0.78, 0, 5.5], fc = faceAt(20, s, f, P, CP.TRAY_W), lean = sm(f, 1336, 1350);
@@ -1244,14 +1249,14 @@ lens(1305, DOF_INSERT);
 // ================================================= S21 (1392-1479) dissolve "...and the cold slows it down like honey from the fridge.": the
 // cook pulls the honey bottle out of the old fridge and squeezes it over a stack of pancakes: nothing; both hands, face straining;
 // one slow blob creeps out.
-const c21 = FIT([body(CP.COOK, 0.4, 1.6, 0.32), body(CP.FRIDGE, 0.3, 1.7, 0.4), body(CP.HONEY_STACK, 0, 0.15, 0.12)], 350, 6, 48, 0.86, 0, 0, ROOM_MESS);
+const c21 = cam3([204.35, 1.5, 0.4], [204.98, 0.95, -2.75], 48);   // review r1: from front-left, so the bottle and the stack show beside the cook (he now stands in front of the counter)
 SHOT_CAMS[21] = () => [K(1392, F(() => c21, 1392, 0.0018, [[1452, 0.004, 10]]), 1, true)];
 SHOT_ACTS[21] = (f, s) => {
   const P = CP.COOK, ctl = CTL15(f);
-  const out = sm(f, 1394, 1412), H0: V3 = [205.3, 1.12, -3.0], H1: V3 = [CP.HONEY_STACK[0] + 0.04, 1.22, CP.HONEY_STACK[2] - 0.04];
+  const out = sm(f, 1394, 1412), H0: V3 = [205.32, 1.12, -2.86], H1: V3 = [CP.HONEY_STACK[0] + 0.04, 1.22, CP.HONEY_STACK[2] - 0.04];
   const bottle = lerp3(H0, H1, out), roll = Math.PI * sm(f, 1404, 1414), squeeze = f >= 1416 ? bump(((f - 1416) % 12) / 12) : 0, both = f >= 1430;
   const B: V3 = [bottle[0], bottle[1] - 0.004 * squeeze, bottle[2]];
-  const fc = faceAt(21, s, f, P, f < 1408 ? CP.FRIDGE : CP.HONEY_STACK);
+  const fc = lerp(faceAt(21, s, f, P, CP.FRIDGE), faceAt(21, s, f, P, CP.HONEY_STACK), sm(f, 1403, 1413));   // review r1: turns over 10 frames (it snapped)
   const grip = (dx: number): V3 => [B[0] + dx, B[1] - 0.06, B[2]];
   const o = flow(f, [[1392, { expr: "smile", facing: fc }], [1416, { expr: "stare", facing: fc }, 6], [1432, { expr: "strain", facing: fc, sweat: 1, tilt: 4 }, 6], [1458, { expr: "aghast", facing: fc, sweat: 1 }, 6]]);
   const W: V3 = [203.3, 0, -2.3], fw = faceAt(21, s, f, W, P);
@@ -1264,8 +1269,8 @@ lens(1392, DOF_MS);
 // ================================================= S22 (1479-1551) dissolve "At forty below, it loses more than half its power,": from inside
 // the giant truck's open bay: the hero, leaning over the grille, clips the tester onto the frosted battery; the needle swings
 // up, then sags into WEAK; the foreman leans in behind; the porch thermometer far behind.
-const H22: V3 = [3.0, 0, 4.85], F22: V3 = [3.45, 0, 4.05];
-const c22 = cam3([2.2, 2.1, 3.6], [3.6, 1.2, 5.25], 46);
+const H22: V3 = [3.0, 0, 4.85], F22: V3 = [3.7, 0, 3.9];   // review r1: the foreman waits fully off-screen (half his face sat on the left edge)
+const c22 = cam3([1.7, 1.75, 3.05], [3.5, 0.82, 5.2], 48);   // review r1: was too close (the hero's head ran off the right edge, his feet off the bottom)
 SHOT_CAMS[22] = () => [K(1479, F(() => c22, 1479, 0.0016), 1, true)];
 SHOT_ACTS[22] = (f, s) => {
   const fc = faceAt(22, s, f, H22, CP.GTRAY), fl = walkS(22, s, FOR, [[4.2, 0, 3.3], F22], f, 1520, 1536), lean = sm(f, 1522, 1534), Pf = fl.p, ff = fl.moving ? fl.facing : faceAt(22, s, f, Pf, CP.GTRAY);
@@ -1274,7 +1279,7 @@ SHOT_ACTS[22] = (f, s) => {
     C(FOR, Pf, { expr: f < 1528 ? "smug" : "worry", facing: ff, ...(fl.moving ? fl.o : {}), tilt: 12 * lean, armR: AR.hipR, armL: AR.hipL } as FigOpts)],
     subj: null, focus: T, ctl: { ...CTL15(f), ...dipIn(f), tester: 1, tsX: T[0], tsY: T[1] - 0.09, tsZ: T[2], tsYaw: Math.PI } as Ctl };
 };
-lens(1479, DOF_INSERT);
+lens(1479, DOF_FS);   // review r1: S22 is now a full shot (the insert blur softened the whole frame)
 
 // ================================================= S23 (1551-1635) "...just when a frozen engine needs twice as much.": the foreman at his
 // truck's fender pulls the oil dipstick; the oil hangs off it like cold honey and won't drip; his face falls.
@@ -1282,17 +1287,17 @@ const F23: V3 = [3.18, 0, 5.15], DIP_IN: V3 = [3.5, 1.24, 5.34], DIP_REST: V3 = 
 const c23 = cam3([1.95, 1.75, 3.75], [3.2, 1.25, 5.1], 46);
 SHOT_CAMS[23] = () => [K(1551, F(() => c23, 1621, 0.0012), 70)];
 SHOT_ACTS[23] = (f, s) => {
-  const fwk = walkS(23, s, FOR, [F22, [3.25, 0, 4.6], F23], f, 1560, 1578), PF = fwk.p;
-  const fc = fwk.moving ? fwk.facing : faceAt(23, s, f, PF, f < 1600 ? CP.GDIP : [3.9, 2.0, 6.1]), pull = sm(f, 1580, 1598);
+  const fwk = walkS(23, s, FOR, [F22, [3.25, 0, 4.6], F23], f, 1553, 1580), PF = fwk.p;
+  const fc = fwk.moving ? fwk.facing : lerp(faceAt(23, s, f, PF, CP.GDIP), faceAt(23, s, f, PF, [3.9, 2.0, 6.1]), sm(f, 1595, 1606)), pull = sm(f, 1580, 1598);   // review r1: turns, no snap
   const held: V3 = [3.3, 1.28, 5.1], hand = f < 1580 ? DIP_IN : f < 1620 ? lerp3(DIP_IN, held, pull) : lerp3(held, DIP_REST, sm(f, 1620, 1632));
   const o = flow(f, [[1551, { expr: "worry" }], [1590, { expr: "stare" }, 6], [1610, { expr: "dismay", tilt: 4 }, 8]]);
   const goo = 0.3 + 0.7 * sm(f, 1590, 1630), letGo = f >= 1632;
   const hw = walkS(23, s, HERO, [H22, [2.0, 0, 5.1], H24], f, 1556, 1620), fh = hw.moving ? hw.facing : faceAt(23, s, f, hw.p, F23);
   const tb = carryBat(23, s, f, hw.p, fh, hw.moving ? hw.d : [1, -0.3], 1.0, 0.45, 0.12, 0.15);
-  const holding = f >= 1578 && !letGo;
+  const holding = f >= 1580 && !letGo;
   return { cast: [C(FOR, PF, { ...o, ...(fwk.moving ? fwk.o : {}), facing: fc, armR: holding ? armTo(23, s, f, PF, hand, 1, fc, 1, "stand", 10, 80) : AR.hipR, armRFront: true, armL: AR.hipL } as FigOpts),
     C(HERO, hw.p, { expr: "smug", facing: fh, ...hw.o, armR: tb.armR, armL: tb.armL, armRFront: true, armLFront: true } as FigOpts)],
-    subj: f < 1578 ? null : FOR, focus: HD(FOR, F23),
+    subj: f < 1580 ? null : FOR, focus: HD(FOR, F23),
     ctl: { ...CTL15(f), tester: 1, leads: f < 1560 ? 1 : 0, ...(() => { const k = sm(f, 1551, 1566), T0: V3 = [3.25, 1.07, 4.98]; return { tsX: lerp(T0[0], tb.B[0], k), tsY: lerp(T0[1], tb.B[1], k), tsZ: lerp(T0[2], tb.B[2], k), tsYaw: lerp(Math.PI, tb.yaw, k) }; })(), hdip: 1, dsX: hand[0], dsY: hand[1] - 0.02, dsZ: hand[2], dsRoll: f >= 1620 ? 1.45 * sm(f, 1620, 1632) : 0.08 * Math.sin(f * 0.2), goo } as Ctl };
 };
 lens(1551, DOF_MS);

@@ -48,22 +48,22 @@ const slab = (a: V3, b: V3, w: number, t: number) => {
 const quad4 = (p: V3[]) => { const g = new THREE.BufferGeometry(); const v = [p[0], p[1], p[2], p[0], p[2], p[3]].flat(); g.setAttribute("position", new THREE.Float32BufferAttribute(v, 3));
   g.setAttribute("uv", new THREE.Float32BufferAttribute([0, 0, 1, 0, 1, 1, 0, 0, 1, 1, 0, 1], 2)); g.computeVertexNormals(); return g; };
 
-export type CabinCar = { g: THREE.Group; body: THREE.Group; TRAY?: V3; set: (o: { dist?: number; t?: number; bob?: number; steer?: number; brake?: number; cut?: number; hood?: number; clamps?: number; lamps?: number }) => void };
+export type CabinCar = { g: THREE.Group; body: THREE.Group; TRAY?: V3; set: (o: { dist?: number; t?: number; bob?: number; steer?: number; brake?: number; cut?: number; hood?: number; clamps?: number; lamps?: number; nose?: number }) => void };
 export const cabinCar = (parent: THREE.Object3D, o: { paint?: string; seat?: string; hood?: boolean } = {}): CabinCar => {
   const C = CABIN, g = new THREE.Group(); parent.add(g); const body = new THREE.Group(); g.add(body);
   const paint = std(o.paint ?? "#2f6fb4", 0.32, 0.45, { envMapIntensity: 1.1, side: THREE.DoubleSide }), trim = std("#202226", 0.6, 0.1), chrome = std("#d8dade", 0.15, 1.0);
   const plastic = std("#2a2c31", 0.75, 0.0), plastic2 = std("#3a3d44", 0.7), carpet = std("#24252a", 0.95), seatM = std(o.seat ?? "#3b3f49", 0.9), seatM2 = std("#2c2f37", 0.9);
   const glass = new THREE.MeshStandardMaterial({ color: "#9fb8c8", roughness: 0.04, metalness: 0.1, transparent: true, opacity: 0.05, envMapIntensity: 0.35, depthWrite: false, side: THREE.DoubleSide });   // r2: at opacity 0.2 / env 1.6 the driver behind it read milky; Rick's drivers read clearly through the glass
-  const b = new GB(), ib = new GB(), pb = new GB(), pgl = new GB(), ps = new GB();   // pb/pgl/ps: passenger door, glass, seat (cutaway)
+  const b = new GB(), ib = new GB(), pb = new GB(), pgl = new GB(), ps = new GB(), nb = new GB();   // nb: the nose (grille panel, grille, headlamps, front bumper; p15 cutaway)   // pb/pgl/ps: passenger door, glass, seat (cutaway)
   const rb = (w: number, h: number, d: number, r: number, x: number, y: number, z: number, m: THREE.Material, B = b) => B.add(new RoundedBoxGeometry(w, h, d, 3, r).translate(x, y, z), m);
   const hw = C.W / 2, xs = hw - 0.02;                                   // outer skin x
   // ---- lower body: sills, the floor pan, front and rear ends, fenders (wheel arches are cut by leaving gaps) ----
   rb(C.W - 0.04, 0.1, 2.0, 0.04, 0, 0.27, -0.2, trim);                  // floor pan underside
   for (const s of [-1, 1]) rb(0.08, 0.14, 1.7, 0.04, s * (hw - 0.04), 0.3, -0.12, paint);   // sills between the arches
   if (!o.hood) rb(C.W - 0.04, 0.22, 0.95, 0.08, 0, 0.73, 1.58, paint);              // front end above the front wheels (engine bay), under the hood
-  else rb(C.W - 0.06, 0.12, 0.06, 0.02, 0, 0.78, 2.02, paint);         // p15: the panel over the grille (the bay is open behind it)
+  else rb(C.W - 0.06, 0.12, 0.06, 0.02, 0, 0.78, 2.02, paint, nb);     // p15: the panel over the grille (the bay is open behind it)
   rb(1.2, 0.3, 0.9, 0.08, 0, 0.5, 1.55, trim);                         // engine underside between the front wheels
-  rb(C.W, 0.22, 0.2, 0.08, 0, 0.42, 2.0, paint);                       // front bumper
+  rb(C.W, 0.22, 0.2, 0.08, 0, 0.42, 2.0, paint, nb);                   // front bumper
   rb(C.W - 0.04, 0.3, 0.8, 0.08, 0, 0.8, -1.62, paint);                // rear end above the rear wheels
   rb(1.2, 0.3, 0.7, 0.08, 0, 0.5, -1.62, trim);                        // boot floor between the rear wheels
   rb(C.W, 0.22, 0.2, 0.08, 0, 0.42, -2.0, paint);                      // rear bumper
@@ -71,8 +71,8 @@ export const cabinCar = (parent: THREE.Object3D, o: { paint?: string; seat?: str
   if (!o.hood) b.add(quad4([[-hw + 0.04, C.COWL[1] - 0.04, C.COWL[0]], [hw - 0.04, C.COWL[1] - 0.04, C.COWL[0]], [hw - 0.06, 0.86, 2.02], [-hw + 0.06, 0.86, 2.02]]), paint);
   const bay: Bay | null = o.hood ? engineBay(body, { x: 0.84, z0: 1.12, z1: 2.0, y0: 0.5, yH: 0.845, paint, tray: [-0.46, 0.56, 1.85], hoodLen: 0.92 }) : null;
   for (const s of [-1, 1]) b.add(quad4([[s * xs, 0.86, 2.02], [s * xs, 0.62, 2.04], [s * xs, 0.62, C.COWL[0]], [s * xs, C.COWL[1] - 0.04, C.COWL[0]]].map((p, i) => (s > 0 ? p : [p[0], p[1], p[2]]) as V3)), paint);
-  rb(1.3, 0.16, 0.05, 0.03, 0, 0.66, 2.08, trim);                      // grille
-  for (const s of [-1, 1]) rb(0.34, 0.1, 0.06, 0.04, s * 0.6, 0.78, 2.06, chrome);   // headlamps
+  rb(1.3, 0.16, 0.05, 0.03, 0, 0.66, 2.08, trim, nb);                  // grille
+  for (const s of [-1, 1]) rb(0.34, 0.1, 0.06, 0.04, s * 0.6, 0.78, 2.06, chrome, nb);   // headlamps
   for (const s of [-1, 1]) rb(0.08, 0.16, 0.05, 0.03, s * 0.78, 0.86, -2.07, std("#b01c1c", 0.3, 0.1, { emissive: "#ff2010", emissiveIntensity: 0.15 }));
   // ---- the doors (skins + inner trim), so a card in a seat is hidden below the chest from outside ----
   for (const s of [-1, 1]) { const B0 = s < 0 ? pb : b, I0 = s < 0 ? pb : ib;   // the passenger side (-x) in its own group: hidden for a cutaway shot
@@ -128,7 +128,7 @@ export const cabinCar = (parent: THREE.Object3D, o: { paint?: string; seat?: str
   for (const s of [-1, 1]) rb(0.12, 0.04, 0.02, 0.01, s * 0.62, C.DASH_TOP - 0.04, C.DASH_Z - 0.005, trim, ib);             // vents
   // steering column + wheel (a group so it can turn)
   const col = slab([C.WHEEL[0], C.DASH_TOP - 0.1, C.DASH_Z + 0.04], C.WHEEL, 0.06, 0.06); ib.add(col, plastic);
-  ib.build(body); b.build(body); pb.build(pax); ps.build(pax);
+  ib.build(body); b.build(body); pb.build(pax); ps.build(pax); const noseG = new THREE.Group(); body.add(noseG); nb.build(noseG);
   const wheelG = new THREE.Group(); wheelG.position.set(...C.WHEEL); wheelG.rotation.x = -C.WHEEL_TILT; body.add(wheelG);
   { const wb = new GB(); wb.add(new THREE.TorusGeometry(C.WHEEL_R, 0.022, 10, 36), plastic); wb.add(new THREE.CylinderGeometry(0.055, 0.055, 0.05, 20).rotateX(Math.PI / 2), plastic2);
     for (const a of [Math.PI / 2, -Math.PI / 6, Math.PI + Math.PI / 6]) wb.add(new THREE.BoxGeometry(C.WHEEL_R, 0.03, 0.02).translate(C.WHEEL_R / 2, 0, 0).rotateZ(a), plastic2);
@@ -156,8 +156,9 @@ export const cabinCar = (parent: THREE.Object3D, o: { paint?: string; seat?: str
   }
   return {
     g, body, TRAY: bay?.TRAY,
-    set: ({ dist = 0, t = 0, bob = 0, steer = 0, brake = 0, cut = 0, hood = 0, clamps = 1 }) => {
+    set: ({ dist = 0, t = 0, bob = 0, steer = 0, brake = 0, cut = 0, hood = 0, clamps = 1, nose = 0 }) => {
       bay?.set({ hood, clamps });
+      { const k = Math.min(1, Math.max(0, nose)), e = k * k * (3 - 2 * k); noseG.position.y = -e * 0.95; noseG.visible = k < 0.98; }   // p15 cutaway: the nose slides straight down out of sight
       pax.visible = cut < 0.5;   // cutaway: the passenger door, its glass and the passenger seat go, for a profile shot of the driver from inside
       spin.forEach((w) => { w.rotation.x = dist / C.R; }); steerG.forEach((h) => { h.rotation.y = steer * 0.42; });
       wheelG.rotation.set(-C.WHEEL_TILT, 0, 0); wheelG.rotateZ(-steer * 1.6);
