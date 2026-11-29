@@ -1,0 +1,197 @@
+[
+{
+"t": 0.0,
+"sfx": "amb_burners",
+"amb": true,
+"dur": 6.8,
+"gain_db": 0
+},
+{
+"t": 0.0,
+"sfx": "fire_run",
+"pan": 0.1,
+"gain_db": 0
+},
+{
+"t": 3.4,
+"sfx": "brooms",
+"pan": -0.3,
+"gain_db": -5
+},
+{
+"t": 5.7,
+"sfx": "burner_pops",
+"pan": -0.3,
+"gain_db": -3
+},
+{
+"t": 6.5,
+"sfx": "amb_yard_night",
+"amb": true,
+"dur": 3.4,
+"gain_db": 0
+},
+{
+"t": 6.75,
+"sfx": "window_bangs",
+"pan": 0.0,
+"gain_db": -2
+},
+{
+"t": 9.6,
+"sfx": "amb_burners",
+"amb": true,
+"dur": 8.3,
+"gain_db": 0
+},
+{
+"t": 9.8,
+"sfx": "pot_pat",
+"pan": 0.1,
+"gain_db": -4
+},
+{
+"t": 11.9,
+"sfx": "burner_pops",
+"pan": 0.2,
+"gain_db": -4
+},
+{
+"t": 13.45,
+"sfx": "sizzle",
+"pan": 0.0,
+"gain_db": -4
+},
+{
+"t": 15.35,
+"sfx": "laugh_crowd",
+"pan": 0.2,
+"gain_db": -2
+},
+{
+"t": 17.6,
+"sfx": "amb_yard_night",
+"amb": true,
+"dur": 2.8,
+"gain_db": 0
+},
+{
+"t": 18.2,
+"sfx": "freeze",
+"pan": 0.0,
+"gain_db": -2
+},
+{
+"t": 20.1,
+"sfx": "amb_office",
+"amb": true,
+"dur": 2.2,
+"gain_db": 0
+},
+{
+"t": 22.0,
+"sfx": "amb_blizzard",
+"amb": true,
+"dur": 8.8,
+"gain_db": 0
+},
+{
+"t": 30.5,
+"sfx": "amb_burners",
+"amb": true,
+"dur": 6.8,
+"gain_db": 0
+},
+{
+"t": 30.9,
+"sfx": "gust_out",
+"pan": 0.0,
+"gain_db": 0
+},
+{
+"t": 32.95,
+"sfx": "cheer",
+"pan": 0.0,
+"gain_db": -2
+},
+{
+"t": 34.67,
+"sfx": "match_strike",
+"pan": 0.0,
+"gain_db": 0
+},
+{
+"t": 35.45,
+"sfx": "fire_run",
+"pan": 0.3,
+"gain_db": 0
+},
+{
+"t": 37.0,
+"sfx": "amb_dawn",
+"amb": true,
+"dur": 14.6,
+"gain_db": 0
+},
+{
+"t": 38.33,
+"sfx": "stinger",
+"gain_db": 0
+},
+{
+"t": 39.8,
+"sfx": "lever_slide",
+"pan": 0.0,
+"gain_db": -2
+},
+{
+"t": 43.5,
+"sfx": "wheel_roll",
+"pan": 0.3,
+"gain_db": -3
+},
+{
+"t": 47.7,
+"sfx": "door_slam",
+"pan": 0.0,
+"gain_db": -1
+},
+{
+"t": 50.1,
+"sfx": "door_bounce",
+"pan": 0.0,
+"gain_db": 0
+},
+{
+"t": 51.3,
+"sfx": "amb_aerial",
+"amb": true,
+"dur": 3.8,
+"gain_db": 0
+},
+{
+"t": 54.8,
+"sfx": "amb_dawn",
+"amb": true,
+"dur": 10.1,
+"gain_db": 0
+},
+{
+"t": 54.9,
+"sfx": "plow_rumble",
+"pan": -0.4,
+"gain_db": 0
+},
+{
+"t": 59.4,
+"sfx": "screech",
+"pan": 0.0,
+"gain_db": 0
+},
+{
+"t": 63.5,
+"sfx": "final_hit",
+"pan": 0.0,
+"gain_db": 9
+}
+]

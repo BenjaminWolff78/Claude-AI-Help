@@ -1,0 +1,1037 @@
+[
+{
+"word": "He",
+"start": 0.0,
+"end": 0.14
+},
+{
+"word": "set",
+"start": 0.14,
+"end": 0.32
+},
+{
+"word": "his",
+"start": 0.32,
+"end": 0.5
+},
+{
+"word": "own",
+"start": 0.5,
+"end": 0.74
+},
+{
+"word": "railroad",
+"start": 0.74,
+"end": 1.16
+},
+{
+"word": "tracks",
+"start": 1.16,
+"end": 1.48
+},
+{
+"word": "on",
+"start": 1.48,
+"end": 1.64
+},
+{
+"word": "fire",
+"start": 1.64,
+"end": 2.0
+},
+{
+"word": "the",
+"start": 2.0,
+"end": 2.2
+},
+{
+"word": "night",
+"start": 2.2,
+"end": 2.34
+},
+{
+"word": "before",
+"start": 2.34,
+"end": 2.6
+},
+{
+"word": "the",
+"start": 2.6,
+"end": 2.76
+},
+{
+"word": "deep",
+"start": 2.76,
+"end": 2.92
+},
+{
+"word": "freeze.",
+"start": 2.92,
+"end": 3.22
+},
+{
+"word": "Everybody",
+"start": 3.42,
+"end": 3.66
+},
+{
+"word": "else",
+"start": 3.66,
+"end": 3.92
+},
+{
+"word": "is",
+"start": 3.92,
+"end": 4.1
+},
+{
+"word": "sweeping",
+"start": 4.1,
+"end": 4.38
+},
+{
+"word": "switches,",
+"start": 4.38,
+"end": 4.72
+},
+{
+"word": "and",
+"start": 4.72,
+"end": 5.14
+},
+{
+"word": "he's",
+"start": 5.14,
+"end": 5.46
+},
+{
+"word": "igniting",
+"start": 5.46,
+"end": 5.78
+},
+{
+"word": "a",
+"start": 5.78,
+"end": 5.96
+},
+{
+"word": "gas",
+"start": 5.96,
+"end": 6.2
+},
+{
+"word": "pipe.",
+"start": 6.2,
+"end": 6.5
+},
+{
+"word": "The",
+"start": 6.68,
+"end": 6.78
+},
+{
+"word": "boss",
+"start": 6.78,
+"end": 7.0
+},
+{
+"word": "hammers",
+"start": 7.0,
+"end": 7.44
+},
+{
+"word": "on",
+"start": 7.44,
+"end": 7.6
+},
+{
+"word": "his",
+"start": 7.6,
+"end": 7.72
+},
+{
+"word": "window.",
+"start": 7.72,
+"end": 8.04
+},
+{
+"word": "\"You're",
+"start": 8.26,
+"end": 8.38
+},
+{
+"word": "gonna",
+"start": 8.38,
+"end": 8.48
+},
+{
+"word": "melt",
+"start": 8.48,
+"end": 8.74
+},
+{
+"word": "my",
+"start": 8.74,
+"end": 8.98
+},
+{
+"word": "railroad!\"",
+"start": 8.98,
+"end": 9.44
+},
+{
+"word": "He",
+"start": 9.68,
+"end": 9.82
+},
+{
+"word": "pats",
+"start": 9.82,
+"end": 10.08
+},
+{
+"word": "his",
+"start": 10.08,
+"end": 10.24
+},
+{
+"word": "coffeepot.",
+"start": 10.24,
+"end": 10.78
+},
+{
+"word": "\"Coffee's",
+"start": 11.14,
+"end": 11.3
+},
+{
+"word": "on.\"",
+"start": 11.3,
+"end": 11.48
+},
+{
+"word": "He",
+"start": 11.76,
+"end": 11.84
+},
+{
+"word": "lights",
+"start": 11.84,
+"end": 12.02
+},
+{
+"word": "every",
+"start": 12.02,
+"end": 12.46
+},
+{
+"word": "burner",
+"start": 12.46,
+"end": 12.76
+},
+{
+"word": "and",
+"start": 12.76,
+"end": 13.06
+},
+{
+"word": "dangles",
+"start": 13.06,
+"end": 13.32
+},
+{
+"word": "a",
+"start": 13.32,
+"end": 13.54
+},
+{
+"word": "dozen",
+"start": 13.54,
+"end": 13.8
+},
+{
+"word": "hot",
+"start": 13.8,
+"end": 14.1
+},
+{
+"word": "dogs",
+"start": 14.1,
+"end": 14.3
+},
+{
+"word": "over",
+"start": 14.3,
+"end": 14.54
+},
+{
+"word": "the",
+"start": 14.54,
+"end": 14.68
+},
+{
+"word": "flames.",
+"start": 14.68,
+"end": 14.96
+},
+{
+"word": "By",
+"start": 15.22,
+"end": 15.3
+},
+{
+"word": "midnight,",
+"start": 15.3,
+"end": 15.66
+},
+{
+"word": "everybody",
+"start": 15.88,
+"end": 16.1
+},
+{
+"word": "is",
+"start": 16.1,
+"end": 16.42
+},
+{
+"word": "calling",
+"start": 16.42,
+"end": 16.64
+},
+{
+"word": "him",
+"start": 16.64,
+"end": 16.92
+},
+{
+"word": "Hot",
+"start": 16.92,
+"end": 17.14
+},
+{
+"word": "Dog.",
+"start": 17.14,
+"end": 17.4
+},
+{
+"word": "Then",
+"start": 17.66,
+"end": 17.84
+},
+{
+"word": "the",
+"start": 17.84,
+"end": 18.18
+},
+{
+"word": "freeze",
+"start": 18.18,
+"end": 18.44
+},
+{
+"word": "arrives,",
+"start": 18.44,
+"end": 18.9
+},
+{
+"word": "twenty-two",
+"start": 19.1,
+"end": 19.46
+},
+{
+"word": "below.",
+"start": 19.46,
+"end": 20.06
+},
+{
+"word": "\"Enjoy",
+"start": 20.28,
+"end": 20.56
+},
+{
+"word": "your",
+"start": 20.56,
+"end": 20.78
+},
+{
+"word": "barbecue,",
+"start": 20.78,
+"end": 21.12
+},
+{
+"word": "Hot",
+"start": 21.4,
+"end": 21.52
+},
+{
+"word": "Dog!\"",
+"start": 21.52,
+"end": 21.82
+},
+{
+"word": "By",
+"start": 22.16,
+"end": 22.3
+},
+{
+"word": "two,",
+"start": 22.3,
+"end": 22.62
+},
+{
+"word": "snow",
+"start": 23.06,
+"end": 23.08
+},
+{
+"word": "is",
+"start": 23.08,
+"end": 23.26
+},
+{
+"word": "packing",
+"start": 23.26,
+"end": 23.6
+},
+{
+"word": "the",
+"start": 23.6,
+"end": 23.84
+},
+{
+"word": "boss's",
+"start": 23.84,
+"end": 24.18
+},
+{
+"word": "switch.",
+"start": 24.18,
+"end": 24.44
+},
+{
+"word": "By",
+"start": 24.88,
+"end": 25.02
+},
+{
+"word": "four,",
+"start": 25.02,
+"end": 25.38
+},
+{
+"word": "it's",
+"start": 25.56,
+"end": 25.76
+},
+{
+"word": "frozen",
+"start": 25.76,
+"end": 26.1
+},
+{
+"word": "solid,",
+"start": 26.1,
+"end": 26.52
+},
+{
+"word": "with",
+"start": 26.52,
+"end": 26.9
+},
+{
+"word": "a",
+"start": 26.9,
+"end": 27.06
+},
+{
+"word": "gap",
+"start": 27.06,
+"end": 27.24
+},
+{
+"word": "as",
+"start": 27.24,
+"end": 27.42
+},
+{
+"word": "skinny",
+"start": 27.42,
+"end": 27.74
+},
+{
+"word": "as",
+"start": 27.74,
+"end": 27.94
+},
+{
+"word": "a",
+"start": 27.94,
+"end": 28.04
+},
+{
+"word": "pencil.",
+"start": 28.04,
+"end": 28.3
+},
+{
+"word": "By",
+"start": 28.3,
+"end": 28.62
+},
+{
+"word": "six,",
+"start": 28.62,
+"end": 28.94
+},
+{
+"word": "it",
+"start": 29.22,
+"end": 29.36
+},
+{
+"word": "could",
+"start": 29.36,
+"end": 29.48
+},
+{
+"word": "swallow",
+"start": 29.48,
+"end": 29.8
+},
+{
+"word": "a",
+"start": 29.8,
+"end": 30.0
+},
+{
+"word": "fist.",
+"start": 30.0,
+"end": 30.26
+},
+{
+"word": "Then",
+"start": 30.66,
+"end": 30.82
+},
+{
+"word": "a",
+"start": 30.82,
+"end": 31.06
+},
+{
+"word": "gust",
+"start": 31.06,
+"end": 31.38
+},
+{
+"word": "extinguishes",
+"start": 31.38,
+"end": 32.08
+},
+{
+"word": "every",
+"start": 32.08,
+"end": 32.5
+},
+{
+"word": "flame,",
+"start": 32.5,
+"end": 32.86
+},
+{
+"word": "and",
+"start": 32.86,
+"end": 33.18
+},
+{
+"word": "the",
+"start": 33.18,
+"end": 33.3
+},
+{
+"word": "yard",
+"start": 33.3,
+"end": 33.58
+},
+{
+"word": "celebrates,",
+"start": 33.58,
+"end": 34.2
+},
+{
+"word": "until",
+"start": 34.2,
+"end": 34.76
+},
+{
+"word": "a",
+"start": 34.76,
+"end": 34.96
+},
+{
+"word": "single",
+"start": 34.96,
+"end": 35.28
+},
+{
+"word": "match",
+"start": 35.28,
+"end": 35.68
+},
+{
+"word": "relights",
+"start": 35.68,
+"end": 36.28
+},
+{
+"word": "everything.",
+"start": 36.28,
+"end": 36.9
+},
+{
+"word": "At",
+"start": 37.12,
+"end": 37.24
+},
+{
+"word": "sunrise,",
+"start": 37.24,
+"end": 37.64
+},
+{
+"word": "he",
+"start": 37.94,
+"end": 38.06
+},
+{
+"word": "turns",
+"start": 38.06,
+"end": 38.3
+},
+{
+"word": "his",
+"start": 38.3,
+"end": 38.5
+},
+{
+"word": "little",
+"start": 38.5,
+"end": 38.74
+},
+{
+"word": "brass",
+"start": 38.74,
+"end": 39.02
+},
+{
+"word": "key,",
+"start": 39.02,
+"end": 39.32
+},
+{
+"word": "and",
+"start": 39.32,
+"end": 39.64
+},
+{
+"word": "his",
+"start": 39.64,
+"end": 39.82
+},
+{
+"word": "switch",
+"start": 39.82,
+"end": 40.04
+},
+{
+"word": "slides",
+"start": 40.04,
+"end": 40.48
+},
+{
+"word": "over",
+"start": 40.48,
+"end": 40.8
+},
+{
+"word": "like",
+"start": 40.8,
+"end": 40.98
+},
+{
+"word": "butter.",
+"start": 40.98,
+"end": 41.38
+},
+{
+"word": "You",
+"start": 41.62,
+"end": 41.68
+},
+{
+"word": "see,",
+"start": 41.68,
+"end": 41.86
+},
+{
+"word": "a",
+"start": 42.14,
+"end": 42.22
+},
+{
+"word": "switch",
+"start": 42.22,
+"end": 42.48
+},
+{
+"word": "is",
+"start": 42.48,
+"end": 42.7
+},
+{
+"word": "two",
+"start": 42.7,
+"end": 42.94
+},
+{
+"word": "skinny",
+"start": 42.94,
+"end": 43.3
+},
+{
+"word": "rails",
+"start": 43.3,
+"end": 43.66
+},
+{
+"word": "that",
+"start": 43.66,
+"end": 43.9
+},
+{
+"word": "slide",
+"start": 43.9,
+"end": 44.24
+},
+{
+"word": "sideways",
+"start": 44.24,
+"end": 44.76
+},
+{
+"word": "to",
+"start": 44.76,
+"end": 45.02
+},
+{
+"word": "steer",
+"start": 45.02,
+"end": 45.26
+},
+{
+"word": "a",
+"start": 45.26,
+"end": 45.38
+},
+{
+"word": "locomotive,",
+"start": 45.38,
+"end": 45.86
+},
+{
+"word": "and",
+"start": 45.86,
+"end": 46.38
+},
+{
+"word": "ice",
+"start": 46.38,
+"end": 46.72
+},
+{
+"word": "jams",
+"start": 46.72,
+"end": 47.16
+},
+{
+"word": "them.",
+"start": 47.16,
+"end": 47.48
+},
+{
+"word": "Ever",
+"start": 47.58,
+"end": 47.7
+},
+{
+"word": "tried",
+"start": 47.7,
+"end": 47.96
+},
+{
+"word": "closing",
+"start": 47.96,
+"end": 48.22
+},
+{
+"word": "a",
+"start": 48.22,
+"end": 48.42
+},
+{
+"word": "car",
+"start": 48.42,
+"end": 48.62
+},
+{
+"word": "door",
+"start": 48.62,
+"end": 48.8
+},
+{
+"word": "with",
+"start": 48.8,
+"end": 49.0
+},
+{
+"word": "ice",
+"start": 49.0,
+"end": 49.22
+},
+{
+"word": "in",
+"start": 49.22,
+"end": 49.38
+},
+{
+"word": "the",
+"start": 49.38,
+"end": 49.48
+},
+{
+"word": "frame?",
+"start": 49.48,
+"end": 49.72
+},
+{
+"word": "It",
+"start": 50.02,
+"end": 50.14
+},
+{
+"word": "bounces",
+"start": 50.14,
+"end": 50.44
+},
+{
+"word": "right",
+"start": 50.44,
+"end": 50.74
+},
+{
+"word": "back.",
+"start": 50.74,
+"end": 51.06
+},
+{
+"word": "Railroads",
+"start": 51.3,
+"end": 51.54
+},
+{
+"word": "really",
+"start": 51.54,
+"end": 51.9
+},
+{
+"word": "light",
+"start": 51.9,
+"end": 52.22
+},
+{
+"word": "burners",
+"start": 52.22,
+"end": 52.56
+},
+{
+"word": "like",
+"start": 52.56,
+"end": 52.72
+},
+{
+"word": "these",
+"start": 52.72,
+"end": 53.02
+},
+{
+"word": "beside",
+"start": 53.02,
+"end": 53.36
+},
+{
+"word": "their",
+"start": 53.36,
+"end": 53.54
+},
+{
+"word": "switches",
+"start": 53.54,
+"end": 53.84
+},
+{
+"word": "every",
+"start": 53.84,
+"end": 54.3
+},
+{
+"word": "deep",
+"start": 54.3,
+"end": 54.58
+},
+{
+"word": "freeze.",
+"start": 54.58,
+"end": 54.86
+},
+{
+"word": "Then",
+"start": 54.86,
+"end": 55.22
+},
+{
+"word": "the",
+"start": 55.36,
+"end": 55.44
+},
+{
+"word": "boss's",
+"start": 55.44,
+"end": 55.88
+},
+{
+"word": "own",
+"start": 55.88,
+"end": 56.14
+},
+{
+"word": "snowplow",
+"start": 56.14,
+"end": 56.74
+},
+{
+"word": "locomotive",
+"start": 56.74,
+"end": 57.32
+},
+{
+"word": "rumbles",
+"start": 57.32,
+"end": 57.82
+},
+{
+"word": "into",
+"start": 57.82,
+"end": 58.08
+},
+{
+"word": "his",
+"start": 58.08,
+"end": 58.28
+},
+{
+"word": "frozen",
+"start": 58.28,
+"end": 58.62
+},
+{
+"word": "switch.",
+"start": 58.62,
+"end": 58.96
+},
+{
+"word": "The",
+"start": 59.34,
+"end": 59.46
+},
+{
+"word": "front",
+"start": 59.46,
+"end": 59.66
+},
+{
+"word": "wheels",
+"start": 59.66,
+"end": 59.9
+},
+{
+"word": "go",
+"start": 59.9,
+"end": 60.1
+},
+{
+"word": "left,",
+"start": 60.1,
+"end": 60.32
+},
+{
+"word": "the",
+"start": 60.64,
+"end": 60.72
+},
+{
+"word": "back",
+"start": 60.72,
+"end": 60.98
+},
+{
+"word": "wheels",
+"start": 60.98,
+"end": 61.24
+},
+{
+"word": "go",
+"start": 61.24,
+"end": 61.42
+},
+{
+"word": "right,",
+"start": 61.42,
+"end": 61.72
+},
+{
+"word": "and",
+"start": 61.94,
+"end": 62.06
+},
+{
+"word": "it",
+"start": 62.06,
+"end": 62.2
+},
+{
+"word": "slides",
+"start": 62.2,
+"end": 62.52
+},
+{
+"word": "sideways",
+"start": 62.52,
+"end": 62.96
+},
+{
+"word": "into",
+"start": 62.96,
+"end": 63.36
+},
+{
+"word": "his",
+"start": 63.36,
+"end": 63.5
+},
+{
+"word": "office.",
+"start": 63.5,
+"end": 63.78
+}
+]

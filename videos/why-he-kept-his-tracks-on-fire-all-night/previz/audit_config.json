@@ -1,0 +1,6 @@
+{"fps": 30, "hero": "hero",
+ "leads": {"hero": "#b8322a", "boss": "#3d6e4e"},
+ "allow_no_face": [[402, 453, "insert: the hot-dog wire"], [528, 603, "insert: the thermometer"], [798, 846, "insert: the pencil in the gap"], [1248, 1425, "you-see explanation cutaways"], [1539, 1644, "aerial: the city junction"], [1698, 1734, "the boss's point of view"], [1770, 1854, "the wheels split"], [1854, 1947, "payoff wide"]],
+ "hook": {"act_tags": ["flames"], "danger_tags": ["flames"], "act_by_s": 0.5, "danger_by_s": 3.0},
+ "payoff": {"range": [1770, 1947], "event_tags": ["locomotive", "office"]},
+ "quotes": [[8.26, 9.44, "boss"], [11.14, 11.48, "hero"], [20.28, 21.82, "boss"]]}

@@ -1,0 +1,1503 @@
+{
+ "title": "Why He Kept His Tracks on Fire All Night",
+ "fps": 30,
+ "length_s": 64.9,
+ "hero": "hero",
+ "home_base": [
+  "switch"
+ ],
+ "key_numbers": [
+  "22"
+ ],
+ "places": {
+  "switch": {
+   "desc": "the hero's switch in a snowy city rail yard: two tracks splitting, a green switch stand with a padlock and lever, a long gas pipe with burners beside the rails, his tiny tin shed with a stovepipe, a coffeepot, a wire of hot dogs, lamp posts, parked boxcars, snowbanks",
+   "light": "night: blue night, sodium yard lamps, orange fire glow; dawn: low pink-gold sun",
+   "time": "night 0-17 s and 30-37 s; dawn 37-46 s"
+  },
+  "yard": {
+   "desc": "the rail yard around the two-storey yard office: its big lit window, a giant wall thermometer and clock, the boss's pickup, sweepers, parked boxcars, signal lights, the city skyline beyond",
+   "light": "night: blue night + office window glow + sodium lamps; dawn: low pink-gold sun",
+   "time": "night 3-9 s, 17-20 s, 32-34 s; dawn 47-65 s"
+  },
+  "office": {
+   "desc": "the boss's office: a desk with radio, two glowing space heaters, a coffee mug, papers, timetable boards, a window onto the yard",
+   "light": "warm lamp and heater glow, the blue yard through the window",
+   "time": "night 20-22 s"
+  },
+  "boss_switch": {
+   "desc": "the boss's switch twenty metres away: the same switch layout with no burners, drifts of snow, a frozen broom, a clock on a lamp post",
+   "light": "night storm: blue, wind-blown snow; dawn for the payoff",
+   "time": "night 22-30 s, 45-47 s; dawn 54-62 s"
+  }
+ },
+ "cast": {
+  "hero": {
+   "role": "the old switchman (hero)",
+   "body": "#b8322a",
+   "look": "small; red plaid wool coat over blue overalls, a blue-and-white striped railroad cap with a curved brim, grey moustache, brass key on a red string at his belt",
+   "lead": true
+  },
+  "boss": {
+   "role": "the yard boss (doubter)",
+   "body": "#3d6e4e",
+   "look": "big and stout; green parka with a fur collar, wide-brimmed brown felt hat, huge black moustache, a whistle on a cord",
+   "lead": true
+  },
+  "crew": {
+   "role": "the yard crew (sweepers)",
+   "body": "#f08a1c",
+   "look": "orange hi-vis vests over dark coats, yellow hard hats; one tall thin worker, one short round one",
+   "lead": false
+  },
+  "driver": {
+   "role": "the snowplow driver",
+   "body": "#f08a1c",
+   "look": "crew member in the cab",
+   "lead": false
+  },
+  "engineer": {
+   "role": "the commuter train engineer",
+   "body": "#2f4f8a",
+   "look": "blue uniform and cap, in the cab",
+   "lead": false
+  }
+ },
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 3.22,
+   "kind": "hook",
+   "text": "He set his own railroad tracks on fire the night before the deep freeze.",
+   "say": {
+    "who": "hero",
+    "verb": "sets on fire",
+    "object": "railroad tracks"
+   },
+   "exaggeration": {
+    "kind": "spectacle",
+    "what": "the fire races down 30 m of pipe like a lit fuse and lights the whole yard orange"
+   }
+  },
+  {
+   "t0": 3.42,
+   "t1": 4.72,
+   "kind": "setup",
+   "text": "Everybody else is sweeping switches,",
+   "say": {
+    "who": "crew",
+    "verb": "sweep",
+    "object": "switches"
+   },
+   "exaggeration": {
+    "kind": "mocking crowd",
+    "what": "a whole row of sweepers brushing in step, snow flying off every broom, while his pipe burns behind them"
+   }
+  },
+  {
+   "t0": 4.72,
+   "t1": 6.5,
+   "kind": "setup",
+   "text": "and he's igniting a gas pipe.",
+   "say": {
+    "who": "hero",
+    "verb": "ignites",
+    "object": "gas pipe"
+   },
+   "exaggeration": {
+    "kind": "spectacle",
+    "what": "one dip of the drip torch and the last burners pop alight in a row, like a lit fuse"
+   }
+  },
+  {
+   "t0": 6.68,
+   "t1": 8.04,
+   "kind": "mock",
+   "text": "The boss hammers on his window.",
+   "say": {
+    "who": "boss",
+    "verb": "hammers on",
+    "object": "office window"
+   },
+   "exaggeration": {
+    "kind": "reaction",
+    "what": "he pounds so hard the pane rattles, frost cracks across it and his mug jumps off the sill"
+   }
+  },
+  {
+   "t0": 8.26,
+   "t1": 9.44,
+   "kind": "quote",
+   "text": "\"You're gonna melt my railroad!\"",
+   "say": {
+    "who": "boss",
+    "verb": "yells from",
+    "object": "office window"
+   },
+   "exaggeration": {
+    "kind": "reaction",
+    "what": "both arms flung out of the window, face red, steam puffing off his head"
+   },
+   "speaker": "boss"
+  },
+  {
+   "t0": 9.68,
+   "t1": 10.78,
+   "kind": "setup",
+   "text": "He pats his coffeepot.",
+   "say": {
+    "who": "hero",
+    "verb": "pats",
+    "object": "coffeepot"
+   },
+   "exaggeration": {
+    "kind": "prop as a joke",
+    "what": "an enamel coffeepot boiling right on the railroad burner, its lid rattling"
+   }
+  },
+  {
+   "t0": 11.14,
+   "t1": 11.48,
+   "kind": "quote",
+   "text": "\"Coffee's on.\"",
+   "say": {
+    "who": "hero",
+    "verb": "says",
+    "object": "coffeepot"
+   },
+   "exaggeration": {
+    "kind": "reaction",
+    "what": "he doesn't even look up; one steam ring puffs off the spout"
+   },
+   "speaker": "hero"
+  },
+  {
+   "t0": 11.76,
+   "t1": 14.96,
+   "kind": "escalation",
+   "text": "He lights every burner and dangles a dozen hot dogs over the flames.",
+   "say": {
+    "who": "hero",
+    "verb": "dangles",
+    "object": "hot dogs"
+   },
+   "exaggeration": {
+    "kind": "prop as a joke",
+    "what": "a dozen hot dogs on a wire over the flames like a backyard barbecue"
+   }
+  },
+  {
+   "t0": 15.22,
+   "t1": 17.4,
+   "kind": "mock",
+   "text": "By midnight, everybody is calling him Hot Dog.",
+   "say": {
+    "who": "crew",
+    "verb": "laughs at",
+    "object": "hero"
+   },
+   "exaggeration": {
+    "kind": "mocking crowd",
+    "what": "the whole crew crowds his shed with ketchup bottles under a hand-painted HOT DOG STAND sign"
+   }
+  },
+  {
+   "t0": 17.66,
+   "t1": 20.06,
+   "kind": "turn",
+   "text": "Then the freeze arrives, twenty-two below.",
+   "say": {
+    "who": "thermometer",
+    "verb": "drops to",
+    "object": "-22 on the thermometer dial"
+   },
+   "exaggeration": {
+    "kind": "scale",
+    "what": "the giant thermometer's red line plunges to -22 and icicles shoot down off the sign"
+   }
+  },
+  {
+   "t0": 20.28,
+   "t1": 21.82,
+   "kind": "quote",
+   "text": "\"Enjoy your barbecue, Hot Dog!\"",
+   "say": {
+    "who": "boss",
+    "verb": "mocks into",
+    "object": "radio"
+   },
+   "exaggeration": {
+    "kind": "prop as a joke",
+    "what": "the boss toasts his feet in fuzzy slippers between two glowing heaters"
+   },
+   "speaker": "boss"
+  },
+  {
+   "t0": 22.16,
+   "t1": 24.44,
+   "kind": "escalation",
+   "text": "By two, snow is packing the boss's switch.",
+   "say": {
+    "who": "snow",
+    "verb": "packs",
+    "object": "boss's switch"
+   },
+   "exaggeration": {
+    "kind": "scale",
+    "what": "snow piles into his switch like a dune over the rails; a broom freezes standing up in it"
+   }
+  },
+  {
+   "t0": 24.88,
+   "t1": 28.3,
+   "kind": "escalation",
+   "text": "By four, it's frozen solid, with a gap as skinny as a pencil.",
+   "say": {
+    "who": "crew",
+    "verb": "measures",
+    "object": "pencil"
+   },
+   "exaggeration": {
+    "kind": "literal figure of speech",
+    "what": "a pencil pushed into the gap stands up on its own"
+   }
+  },
+  {
+   "t0": 28.3,
+   "t1": 30.26,
+   "kind": "escalation",
+   "text": "By six, it could swallow a fist.",
+   "say": {
+    "who": "crew",
+    "verb": "puts",
+    "object": "fist"
+   },
+   "exaggeration": {
+    "kind": "literal figure of speech",
+    "what": "a whole gloved fist disappears into the gap"
+   }
+  },
+  {
+   "t0": 30.66,
+   "t1": 32.86,
+   "kind": "fake_out",
+   "text": "Then a gust extinguishes every flame,",
+   "say": {
+    "who": "gust",
+    "verb": "blows out",
+    "object": "flames"
+   },
+   "exaggeration": {
+    "kind": "reaction",
+    "what": "every flame blows out in a domino sweep; the hot dogs swing sideways and his cap pops up"
+   }
+  },
+  {
+   "t0": 32.86,
+   "t1": 34.2,
+   "kind": "fake_out",
+   "text": "and the yard celebrates,",
+   "say": {
+    "who": "crew",
+    "verb": "celebrates with",
+    "object": "brooms"
+   },
+   "exaggeration": {
+    "kind": "mocking crowd",
+    "what": "the whole yard dances round his dark pipe, brooms and hard hats fly up, the boss pumps both fists in his window"
+   }
+  },
+  {
+   "t0": 34.2,
+   "t1": 36.9,
+   "kind": "turn",
+   "text": "until a single match relights everything.",
+   "say": {
+    "who": "hero",
+    "verb": "strikes",
+    "object": "match"
+   },
+   "exaggeration": {
+    "kind": "spectacle",
+    "what": "one match and the fire races the whole line in a second with a whoosh; every jaw drops"
+   }
+  },
+  {
+   "t0": 37.12,
+   "t1": 39.32,
+   "kind": "reveal",
+   "text": "At sunrise, he turns his little brass key,",
+   "say": {
+    "who": "hero",
+    "verb": "turns",
+    "object": "brass key"
+   },
+   "exaggeration": {
+    "kind": "prop as a joke",
+    "what": "the little brass key on its red string; the lock pops open with a puff of warm steam"
+   }
+  },
+  {
+   "t0": 39.32,
+   "t1": 41.38,
+   "kind": "reveal",
+   "text": "and his switch slides over like butter.",
+   "say": {
+    "who": "hero",
+    "verb": "throws",
+    "object": "switch lever"
+   },
+   "exaggeration": {
+    "kind": "literal figure of speech",
+    "what": "the switch slides with one finger while a stick of butter melts on the warm rail"
+   }
+  },
+  {
+   "t0": 41.62,
+   "t1": 45.86,
+   "kind": "you_see",
+   "text": "You see, a switch is two skinny rails that slide sideways to steer a locomotive,",
+   "say": {
+    "who": "narrator",
+    "verb": "shows",
+    "object": "switch points"
+   },
+   "exaggeration": {
+    "kind": "scale",
+    "what": "straight down from above: the points slide like giant scissors and steer the wheel"
+   }
+  },
+  {
+   "t0": 45.86,
+   "t1": 47.48,
+   "kind": "mechanism",
+   "text": "and ice jams them.",
+   "say": {
+    "who": "ice",
+    "verb": "jams",
+    "object": "boss's switch"
+   },
+   "exaggeration": {
+    "kind": "scale",
+    "what": "a block of ice the size of a brick wedges the boss's points apart"
+   }
+  },
+  {
+   "t0": 47.58,
+   "t1": 49.72,
+   "kind": "comparison",
+   "text": "Ever tried closing a car door with ice in the frame?",
+   "say": {
+    "who": "boss",
+    "verb": "slams",
+    "object": "truck door"
+   },
+   "exaggeration": {
+    "kind": "reaction",
+    "what": "he slams his pickup door with both hands and a grunt"
+   }
+  },
+  {
+   "t0": 50.02,
+   "t1": 51.06,
+   "kind": "comparison",
+   "text": "It bounces right back.",
+   "say": {
+    "who": "truck door",
+    "verb": "bounces back at",
+    "object": "boss"
+   },
+   "exaggeration": {
+    "kind": "reaction",
+    "what": "it bounces back so hard it spins him round and knocks his hat off"
+   }
+  },
+  {
+   "t0": 51.3,
+   "t1": 54.86,
+   "kind": "mechanism",
+   "text": "Railroads really light burners like these beside their switches every deep freeze.",
+   "say": {
+    "who": "narrator",
+    "verb": "shows",
+    "object": "burners"
+   },
+   "exaggeration": {
+    "kind": "scale",
+    "what": "high up: every switch across the big city junction glowing with its own line of fire"
+   }
+  },
+  {
+   "t0": 54.86,
+   "t1": 58.96,
+   "kind": "payoff",
+   "text": "Then the boss's own snowplow locomotive rumbles into his frozen switch.",
+   "say": {
+    "who": "snowplow",
+    "verb": "rumbles into",
+    "object": "boss's switch"
+   },
+   "exaggeration": {
+    "kind": "scale",
+    "what": "the snowplow throws a wall of snow higher than the office"
+   }
+  },
+  {
+   "t0": 59.34,
+   "t1": 61.72,
+   "kind": "payoff",
+   "text": "The front wheels go left, the back wheels go right,",
+   "say": {
+    "who": "wheels",
+    "verb": "split",
+    "object": "locomotive"
+   },
+   "exaggeration": {
+    "kind": "spectacle",
+    "what": "front wheels go one way, back wheels the other: the locomotive jackknifes in a fan of sparks"
+   }
+  },
+  {
+   "t0": 61.94,
+   "t1": 63.78,
+   "kind": "payoff",
+   "text": "and it slides sideways into his office.",
+   "say": {
+    "who": "locomotive",
+    "verb": "slides into",
+    "object": "office"
+   },
+   "exaggeration": {
+    "kind": "spectacle",
+    "what": "it slides sideways through the office wall; boards, papers and the boss's mug fly"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "t0": 0.0,
+   "t1": 3.3,
+   "place": "switch",
+   "size": "MS",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "railroad tracks",
+    "gas pipe",
+    "flames"
+   ],
+   "face": true,
+   "in": {
+    "type": "open"
+   },
+   "action": [
+    "0.0 night, falling snow: the hero crouches at his switch and touches a long lit match-stick to the gas pipe beside the rail; the flame front is already racing along the pipe toward the lens",
+    "1.2 the flames run past the lens one burner after another, lighting his face and the rails orange",
+    "2.2 he stands, shakes out the match-stick, and the camera cranes up to the whole burning line with the yard office's lit window behind"
+   ],
+   "text": [
+    "SWITCH 7 on the switch stand",
+    "FREEZE TONIGHT -22 on the yard board"
+   ],
+   "cam": "low push along the rail, then a fast crane up and back (already moving at frame 1)",
+   "angle": [
+    "low"
+   ],
+   "fast": [
+    "flames"
+   ]
+  },
+  {
+   "id": "S2",
+   "t0": 3.3,
+   "t1": 4.9,
+   "place": "switch",
+   "size": "WS",
+   "kind": "story",
+   "subject": "crew",
+   "cast": [
+    "crew"
+   ],
+   "objects": [
+    "switches",
+    "brooms"
+   ],
+   "face": true,
+   "in": {
+    "type": "move"
+   },
+   "action": [
+    "3.4 past the end of his burning pipe, a row of yard workers in hi-vis vests sweep snow off the siding switches in step, snow puffing off every broom, the yard office lit behind them",
+    "4.3 the nearest sweeper stops and stares at the fire, broom raised"
+   ],
+   "text": [],
+   "cam": "glide down from the crane toward the sweepers",
+   "fast": [
+    "railroad tracks"
+   ]
+  },
+  {
+   "id": "S3",
+   "t0": 4.9,
+   "t1": 6.5,
+   "place": "switch",
+   "size": "FS",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "gas pipe",
+    "flames"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "4.9 the hero walks the line to the valve end with his drip torch",
+    "5.7 he dips it to the pipe and the last burners catch"
+   ],
+   "text": [],
+   "cam": "track with him, eased",
+   "time_jump": true,
+   "fast": [
+    "flames"
+   ]
+  },
+  {
+   "id": "S4",
+   "t0": 6.5,
+   "t1": 8.2,
+   "place": "yard",
+   "size": "MS",
+   "kind": "story",
+   "subject": "boss",
+   "cast": [
+    "boss"
+   ],
+   "objects": [
+    "office window",
+    "mug"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "6.6 the yard office's big lit window: the boss pounds on the glass with both fists",
+    "7.2 the pane rattles, frost cracks across it, his mug jumps off the sill"
+   ],
+   "text": [
+    "YARD OFFICE over the window"
+   ],
+   "cam": "crane up the office wall to the window, eased"
+  },
+  {
+   "id": "S5",
+   "t0": 8.2,
+   "t1": 9.6,
+   "place": "yard",
+   "size": "MCU",
+   "kind": "story",
+   "subject": "boss",
+   "cast": [
+    "boss"
+   ],
+   "objects": [
+    "office window",
+    "railroad tracks"
+   ],
+   "face": true,
+   "in": {
+    "type": "move"
+   },
+   "action": [
+    "8.2 he has slid the window open and leans out, both arms flung toward the yard, face red",
+    "8.5 'You're gonna melt my railroad!', steam puffs off his head; below and behind him the hero tiny by his fire line"
+   ],
+   "text": [],
+   "cam": "fast push into his face over the sill (8 frames), then creep"
+  },
+  {
+   "id": "S6",
+   "t0": 9.6,
+   "t1": 11.7,
+   "place": "switch",
+   "size": "MCU",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "coffeepot",
+    "flames"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "9.7 the hero beside the flames: an enamel coffeepot sits right on a burner, lid rattling",
+    "10.2 he pats the pot without looking up at the office",
+    "11.1 'Coffee's on.' deadpan; one steam ring puffs off the spout"
+   ],
+   "text": [],
+   "fast": [
+    "flames"
+   ]
+  },
+  {
+   "id": "S7",
+   "t0": 11.7,
+   "t1": 13.4,
+   "place": "switch",
+   "size": "FS",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "burners",
+    "gas pipe",
+    "flames",
+    "hot dogs"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "11.8 he walks along the pipe with the long match-stick, lighting burner after burner: pop, pop, pop",
+    "12.8 each new flame jumps up as he passes"
+   ],
+   "text": [],
+   "cam": "track beside him, eased",
+   "time_jump": true,
+   "fast": [
+    "flames"
+   ]
+  },
+  {
+   "id": "S8",
+   "t0": 13.4,
+   "t1": 15.1,
+   "place": "switch",
+   "size": "CU",
+   "kind": "insert",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "hot dogs",
+    "flames"
+   ],
+   "face": false,
+   "in": {
+    "type": "move"
+   },
+   "action": [
+    "13.4 insert: a wire strung over the flames with a dozen hot dogs hanging from it",
+    "14.0 his gloved hand turns them one by one; they sizzle and drip"
+   ],
+   "text": [
+    "12 painted on the hot dog box"
+   ],
+   "cam": "push in along the wire",
+   "fast": [
+    "flames"
+   ]
+  },
+  {
+   "id": "S9",
+   "t0": 15.1,
+   "t1": 17.6,
+   "place": "switch",
+   "size": "MS",
+   "kind": "story",
+   "subject": "crew",
+   "cast": [
+    "crew",
+    "hero"
+   ],
+   "objects": [
+    "shed",
+    "HOT DOG STAND sign",
+    "ketchup"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "15.2 midnight: the crew crowds round his little shed, laughing, two of them waving ketchup bottles",
+    "16.2 the tall worker finishes painting HOT DOG STAND over the shed door",
+    "17.0 the hero, in the doorway, sips his coffee, unbothered"
+   ],
+   "text": [
+    "HOT DOG STAND painted over the shed door",
+    "12:00 on the yard clock"
+   ],
+   "time_jump": true
+  },
+  {
+   "id": "S10",
+   "t0": 17.6,
+   "t1": 20.1,
+   "place": "yard",
+   "size": "CU",
+   "kind": "insert",
+   "subject": null,
+   "cast": [],
+   "objects": [
+    "thermometer",
+    "snow"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "17.7 the giant thermometer on the office wall: the red line plunges",
+    "18.8 it stops at -22; frost spreads over the glass and icicles shoot down off the sign",
+    "19.5 the snow turns sideways"
+   ],
+   "text": [
+    "-22 on the thermometer dial"
+   ],
+   "cam": "tilt down with the red line",
+   "time_jump": true
+  },
+  {
+   "id": "S11",
+   "t0": 20.1,
+   "t1": 22.0,
+   "place": "office",
+   "size": "MCU",
+   "kind": "story",
+   "subject": "boss",
+   "cast": [
+    "boss"
+   ],
+   "objects": [
+    "radio",
+    "heaters",
+    "window"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "20.1 the camera passes through the office window: the boss with his feet up on a stool between two glowing heaters",
+    "20.4 'Enjoy your barbecue, Hot Dog!' into his yard radio, smug",
+    "21.4 he snickers, the timetables and track diagram behind him"
+   ],
+   "text": [],
+   "cam": "slow push in on him"
+  },
+  {
+   "id": "S12",
+   "t0": 22.0,
+   "t1": 24.7,
+   "place": "boss_switch",
+   "size": "WS",
+   "kind": "story",
+   "subject": "crew",
+   "cast": [
+    "crew"
+   ],
+   "objects": [
+    "boss's switch",
+    "snow",
+    "broom"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "22.1 2 a.m. at the boss's switch: no fire, snow blowing in sideways and piling into the rails like a dune",
+    "23.0 the short round worker shovels in a panic, his face lit by the lamp post",
+    "24.0 his broom stands frozen upright in the drift beside him; the lamp post clock reads 2:00"
+   ],
+   "text": [
+    "SWITCH 8 on the switch stand",
+    "2:00 on the clock"
+   ],
+   "cam": "slow push toward the switch",
+   "time_jump": true
+  },
+  {
+   "id": "S13",
+   "t0": 24.7,
+   "t1": 26.6,
+   "place": "boss_switch",
+   "size": "MS",
+   "kind": "story",
+   "subject": "crew",
+   "cast": [
+    "crew"
+   ],
+   "objects": [
+    "switch points",
+    "ice",
+    "pencil"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "24.8 4 a.m.: the short worker kneels at the points with a flashlight in his teeth",
+    "25.6 he pulls a yellow pencil from behind his ear and pushes it into the gap"
+   ],
+   "text": [
+    "4:00 on his wristwatch"
+   ],
+   "angle": [
+    "low"
+   ],
+   "time_jump": true
+  },
+  {
+   "id": "S14",
+   "t0": 26.6,
+   "t1": 28.2,
+   "place": "boss_switch",
+   "size": "CU",
+   "kind": "insert",
+   "subject": null,
+   "cast": [
+    "crew"
+   ],
+   "objects": [
+    "switch points",
+    "ice",
+    "pencil"
+   ],
+   "face": false,
+   "in": {
+    "type": "move"
+   },
+   "action": [
+    "26.6 straight down on the points: packed ice between the moving rail and the fixed rail, a thin gap",
+    "27.2 his glove lets go and the pencil stands up in the gap on its own"
+   ],
+   "text": [],
+   "angle": [
+    "top"
+   ]
+  },
+  {
+   "id": "S15",
+   "t0": 28.2,
+   "t1": 30.5,
+   "place": "boss_switch",
+   "size": "MS",
+   "kind": "story",
+   "subject": "crew",
+   "cast": [
+    "crew"
+   ],
+   "objects": [
+    "switch points",
+    "ice",
+    "fist"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "28.3 6 a.m., low beside the points: the ice has pried the gap wide, the pencil lies in it",
+    "29.3 the worker pushes his whole gloved fist into the gap, aghast"
+   ],
+   "text": [
+    "6:00 on the lamp-post clock"
+   ],
+   "angle": [
+    "low"
+   ],
+   "time_jump": true
+  },
+  {
+   "id": "S16",
+   "t0": 30.5,
+   "t1": 32.7,
+   "place": "switch",
+   "size": "WS",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "gust",
+    "flames",
+    "hot dogs"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "30.6 a gust blasts snow along the hero's pipe",
+    "31.0 the flames go out one after another in a domino sweep, the hot dogs swing sideways",
+    "31.8 his cap pops up off his head and lands back on it"
+   ],
+   "text": [],
+   "cam": "whip along the line with the gust",
+   "fast": [
+    "flames",
+    "gust"
+   ]
+  },
+  {
+   "id": "S17",
+   "t0": 32.7,
+   "t1": 34.3,
+   "place": "switch",
+   "size": "MS",
+   "kind": "story",
+   "subject": "crew",
+   "cast": [
+    "crew",
+    "boss",
+    "hero"
+   ],
+   "objects": [
+    "brooms",
+    "hard hats",
+    "office window"
+   ],
+   "face": true,
+   "in": {
+    "type": "whip"
+   },
+   "action": [
+    "32.8 the crew dances round his dark pipe, brooms and hard hats fly into the air",
+    "33.5 behind them, the boss pumps both fists in his lit window; the hero stands still in the middle"
+   ],
+   "text": [],
+   "cam": "fast pull back from the dancing crew to include the office",
+   "punch": true
+  },
+  {
+   "id": "S18",
+   "t0": 34.3,
+   "t1": 35.4,
+   "place": "switch",
+   "size": "CU",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "match",
+    "gas pipe"
+   ],
+   "face": true,
+   "in": {
+    "type": "cut"
+   },
+   "action": [
+    "34.4 close: the hero strikes one match on the rail",
+    "35.0 he lowers it to the pipe"
+   ],
+   "text": [],
+   "cam": "push in on the match",
+   "punch": true
+  },
+  {
+   "id": "S19",
+   "t0": 35.4,
+   "t1": 37.0,
+   "place": "switch",
+   "size": "WS",
+   "kind": "story",
+   "subject": "crew",
+   "cast": [
+    "crew",
+    "hero"
+   ],
+   "objects": [
+    "flames",
+    "gas pipe"
+   ],
+   "face": true,
+   "in": {
+    "type": "whip"
+   },
+   "action": [
+    "35.4 the fire races down the whole line with a whoosh",
+    "36.2 the flame front arrives at the crew; their faces drop in the orange light, a broom falls"
+   ],
+   "text": [],
+   "cam": "fast whip along the flame front, ending on the crew",
+   "fast": [
+    "flames",
+    "gas pipe",
+    "burners",
+    "railroad tracks"
+   ]
+  },
+  {
+   "id": "S20",
+   "t0": 37.0,
+   "t1": 39.3,
+   "place": "switch",
+   "size": "MCU",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "brass key",
+    "padlock",
+    "switch stand"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "37.1 sunrise: the hero kneels at the switch stand and brings the little brass key on its red string to the padlock",
+    "38.6 he turns it: click, the lock pops open with a puff of steam"
+   ],
+   "text": [
+    "SWITCH 7"
+   ],
+   "time_jump": true,
+   "fast": [
+    "flames"
+   ]
+  },
+  {
+   "id": "S21",
+   "t0": 39.3,
+   "t1": 41.6,
+   "place": "switch",
+   "size": "MS",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "switch lever",
+    "switch points",
+    "butter"
+   ],
+   "face": true,
+   "in": {
+    "type": "move"
+   },
+   "action": [
+    "39.4 he stands and throws the lever with one finger; the points slide over smoothly",
+    "40.2 a stick of butter melts on the warm rail beside them"
+   ],
+   "text": [],
+   "cam": "pull back and up from the lever",
+   "fast": [
+    "flames"
+   ]
+  },
+  {
+   "id": "S22",
+   "t0": 41.6,
+   "t1": 43.4,
+   "place": "switch",
+   "size": "CU",
+   "kind": "cutaway",
+   "subject": null,
+   "cast": [],
+   "objects": [
+    "switch points",
+    "locomotive wheel"
+   ],
+   "face": false,
+   "in": {
+    "type": "move"
+   },
+   "action": [
+    "41.7 straight down over the switch: the two skinny point rails slide sideways together like scissors",
+    "42.8 they lock against the outer rail"
+   ],
+   "text": [],
+   "cam": "crane up to straight down",
+   "angle": [
+    "top"
+   ]
+  },
+  {
+   "id": "S23",
+   "t0": 43.4,
+   "t1": 45.8,
+   "place": "switch",
+   "size": "MS",
+   "kind": "cutaway",
+   "subject": null,
+   "cast": [
+    "engineer"
+   ],
+   "objects": [
+    "switch points",
+    "locomotive wheel",
+    "locomotive"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "43.5 low beside the points: the morning commuter's front wheel rolls in and the point rail steers its flange onto the other track",
+    "44.6 the locomotive follows its wheels onto the diverging route"
+   ],
+   "text": [],
+   "cam": "follow the wheel",
+   "angle": [
+    "low"
+   ],
+   "time_jump": true,
+   "fast": [
+    "locomotive",
+    "locomotive wheel",
+    "engineer",
+    "flames",
+    "gas pipe",
+    "burners"
+   ]
+  },
+  {
+   "id": "S24",
+   "t0": 45.8,
+   "t1": 47.5,
+   "place": "boss_switch",
+   "size": "CU",
+   "kind": "cutaway",
+   "subject": null,
+   "cast": [],
+   "objects": [
+    "ice",
+    "boss's switch",
+    "switch points"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 8
+   },
+   "action": [
+    "45.9 the same top view at the boss's switch: a brick of ice wedges his points apart",
+    "46.6 the lever jerks but the points won't close"
+   ],
+   "text": [],
+   "angle": [
+    "top"
+   ]
+  },
+  {
+   "id": "S25",
+   "t0": 47.5,
+   "t1": 50.0,
+   "place": "yard",
+   "size": "MS",
+   "kind": "story",
+   "subject": "boss",
+   "cast": [
+    "boss"
+   ],
+   "objects": [
+    "pickup truck",
+    "truck door"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "47.6 by the office, the boss slams his frosted pickup door with both hands",
+    "48.9 it bounces right back open",
+    "49.6 he grabs it again, red-faced"
+   ],
+   "text": []
+  },
+  {
+   "id": "S26",
+   "t0": 50.0,
+   "t1": 51.3,
+   "place": "yard",
+   "size": "MCU",
+   "kind": "reaction",
+   "subject": "boss",
+   "cast": [
+    "boss"
+   ],
+   "objects": [
+    "truck door"
+   ],
+   "face": true,
+   "in": {
+    "type": "cut"
+   },
+   "action": [
+    "50.0 he slams harder; the door bounces back so hard it spins him round",
+    "50.7 his hat flies off"
+   ],
+   "text": [],
+   "cam": "fast push in"
+  },
+  {
+   "id": "S27",
+   "t0": 51.3,
+   "t1": 54.8,
+   "place": "yard",
+   "size": "EWS",
+   "kind": "aerial",
+   "subject": null,
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "burners",
+    "switches",
+    "city"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "51.3 crane up over the yard at dawn: the hero's line of fire glowing",
+    "52.6 higher: across the big city junction beyond, every switch burns with its own line of fire",
+    "54.0 the city skyline in the pink sky"
+   ],
+   "text": [],
+   "cam": "crane up and back, eased",
+   "angle": [
+    "high"
+   ],
+   "time_jump": true,
+   "fast": [
+    "flames",
+    "gas pipe",
+    "burners",
+    "railroad tracks",
+    "switches",
+    "switch points"
+   ]
+  },
+  {
+   "id": "S28",
+   "t0": 54.8,
+   "t1": 56.6,
+   "place": "boss_switch",
+   "size": "WS",
+   "kind": "story",
+   "subject": "crew",
+   "cast": [
+    "crew"
+   ],
+   "objects": [
+    "snowplow",
+    "boss's switch",
+    "snow"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "54.9 low by the boss's frozen switch: his yellow snowplow locomotive rumbles toward it, throwing a wall of snow",
+    "55.8 the short worker dives out of the way"
+   ],
+   "text": [],
+   "cam": "slow push as the plow approaches",
+   "angle": [
+    "low"
+   ],
+   "fast": [
+    "driver",
+    "snowplow",
+    "locomotive",
+    "wheels",
+    "front wheels",
+    "back wheels"
+   ]
+  },
+  {
+   "id": "S29",
+   "t0": 56.6,
+   "t1": 57.8,
+   "place": "office",
+   "size": "WS",
+   "kind": "pov",
+   "subject": null,
+   "cast": [],
+   "objects": [
+    "snowplow",
+    "boss's switch"
+   ],
+   "face": false,
+   "in": {
+    "type": "cut"
+   },
+   "action": [
+    "56.6 the boss's view out of his office window: his yellow snowplow charges down the track at his frozen switch, a wall of snow off its blade",
+    "57.3 it reaches the switch"
+   ],
+   "text": [],
+   "cam": "the boss's eye line through the glass, slow push",
+   "punch": true,
+   "fast": [
+    "driver",
+    "snowplow",
+    "locomotive",
+    "wheels",
+    "front wheels",
+    "back wheels"
+   ]
+  },
+  {
+   "id": "S30",
+   "t0": 57.8,
+   "t1": 59.0,
+   "place": "yard",
+   "size": "MS",
+   "kind": "story",
+   "subject": "boss",
+   "cast": [
+    "boss"
+   ],
+   "objects": [
+    "office window",
+    "mug"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "57.8 the boss in his office window, mug raised, smug, watching his plow come"
+   ],
+   "text": []
+  },
+  {
+   "id": "S31",
+   "t0": 59.0,
+   "t1": 61.8,
+   "place": "boss_switch",
+   "size": "MS",
+   "kind": "story",
+   "subject": null,
+   "cast": [
+    "driver"
+   ],
+   "objects": [
+    "wheels",
+    "front wheels",
+    "back wheels",
+    "switch points",
+    "locomotive",
+    "sparks"
+   ],
+   "face": false,
+   "in": {
+    "type": "cut"
+   },
+   "action": [
+    "59.4 the front wheels take the left rail",
+    "60.6 the back wheels take the right: the locomotive jackknifes in a fan of sparks",
+    "61.4 it starts sliding sideways"
+   ],
+   "text": [],
+   "cam": "fast track beside the wheels",
+   "punch": true,
+   "fast": [
+    "driver",
+    "snowplow",
+    "locomotive",
+    "wheels",
+    "front wheels",
+    "back wheels",
+    "sparks"
+   ]
+  },
+  {
+   "id": "S32",
+   "t0": 61.8,
+   "t1": 64.9,
+   "place": "yard",
+   "size": "WS",
+   "kind": "payoff",
+   "subject": null,
+   "cast": [
+    "driver"
+   ],
+   "objects": [
+    "locomotive",
+    "office"
+   ],
+   "face": true,
+   "in": {
+    "type": "ride"
+   },
+   "action": [
+    "61.9 wide: the locomotive slides sideways across the yard toward the office",
+    "63.4 on 'office' its nose crashes through the office wall: bricks and papers fly, the blast pops the boss out of his window",
+    "64.0 he lands sitting on his own plow's hood, dazed, holding his empty mug"
+   ],
+   "text": [],
+   "cam": "wide on the slide, shake on the impact, then push in on him sitting on the hood",
+   "fast": [
+    "driver",
+    "boss",
+    "mug",
+    "snowplow",
+    "locomotive",
+    "wheels",
+    "front wheels",
+    "back wheels",
+    "sparks",
+    "switches",
+    "switch points"
+   ]
+  }
+ ],
+ "ending": {
+  "event": "the boss's snowplow locomotive splits at his frozen switch and slides sideways through his office wall",
+  "t": 63.36,
+  "objects": [
+   "locomotive",
+   "office"
+  ]
+ }
+}
