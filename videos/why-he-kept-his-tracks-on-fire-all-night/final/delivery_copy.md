@@ -1,16 +1,19 @@
 # Why He Kept His Tracks on Fire All Night
 
-## Title (5 options, vidIQ score, short)
+## Title (revised Nov 29: broader, in Rick's "Why + thing + paradox" shape; vidIQ score, short)
 
 | Title | Score |
 |---|---|
-| **Why He Kept His Tracks on Fire All Night** (pick) | **90** |
-| The Switchman Who Set His Tracks on Fire | 89 |
-| Why Train Tracks Burn on the Coldest Night | 88 |
-| He Set the Tracks on Fire Before the Freeze | 87 |
+| **Why Train Tracks Burn on the Coldest Night** (pick) | **88** |
+| Why Train Tracks Are Set on Fire in Winter | 88 |
 | Why Railroads Set Their Own Tracks on Fire | 86 |
+| Why Railroads Set Their Tracks on Fire | 85 |
+| Why Railroads Burn Their Own Tracks | 84 |
 
-Pick: the highest score, and it names the dumb act (tracks on fire) and the time (all night) while the payoff stays hidden for the video. No emoji.
+Pick: tied top score, 8 words and 42 characters (the 9-word tie runs over the 4-8 word rule). It is about train tracks in
+general rather than one man, leads with the thing, and keeps the payoff hidden the way "Why Perfect Railroads Don't Work" does.
+The earlier title ("Why He Kept His Tracks on Fire All Night", 90) scored higher but is a single-story title. No emoji.
+The video file keeps its name (it matches the voice mp3).
 
 ## Description
 

@@ -51,7 +51,7 @@ the two G1j speed steps inside the whips; one eye-look step on the boss at 49.2 
 
 ## Budgets
 
-vidIQ: 45 credits (2713 -> 2668, all in step 1; 0 since). ElevenLabs: 2 voice takes, 0 sound-effect generations (every effect and
+vidIQ: 60 credits (45 in step 1, 15 on Nov 29 for three revised-title scores; 2623 -> 2608). ElevenLabs: 2 voice takes, 0 sound-effect generations (every effect and
 the music are original synthesis; the unlock sting and the crew cheer are reused from the battery video).
 
 ## Self-review against Rick's frames
