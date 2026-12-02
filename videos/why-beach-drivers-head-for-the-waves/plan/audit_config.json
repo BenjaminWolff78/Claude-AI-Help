@@ -1,0 +1,6 @@
+{"fps": 30, "hero": "hero",
+ "leads": {"hero": "#c0392b", "chrome": "#1f5fbf"},
+ "allow_no_face": [[624, 659, "S10: the wave buries the truck"], [909, 968, "S15 insert: the wheel sinks, the watch"], [1263, 1326, "S20 cutaway: the slice under the tire"], [1326, 1392, "S21 insert: dry grains"], [1392, 1458, "S22 cutaway: the wet strip"], [1458, 1515, "S23 insert: water bridges"], [1755, 1821, "S27 aerial: the whole beach under water"], [1884, 1968, "S29 payoff: the wave over the chrome roof"]],
+ "hook": {"act_tags": ["old truck"], "danger_tags": ["wave", "ocean"], "act_by_s": 0.5, "danger_by_s": 3.0},
+ "payoff": {"range": [1884, 1968], "event_tags": ["wave", "chrome truck", "antenna"]},
+ "quotes": [[4.5, 5.5, "chrome"], [11.4, 12.16, "hero"], [17.9, 19.5, "chrome"]]}

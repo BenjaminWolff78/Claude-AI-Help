@@ -1,0 +1,2 @@
+{"beach": [{"name": "lifeguard tower", "min": [-2.6, 1.0, 15.2], "max": [-0.6, 5.6, 17.2]}, {"name": "tide board", "min": [-23.6, 0.6, 12.7], "max": [-21.6, 2.4, 13.1]}],
+ "ramp": [{"name": "ranger truck", "min": [68.0, 3.2, 20.8], "max": [73.2, 5.0, 22.8]}], "cab": [], "sand": [], "seats": {}}

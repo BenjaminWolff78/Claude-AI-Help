@@ -1,0 +1,1350 @@
+{
+ "title": "Why Beach Drivers Head for the Waves",
+ "fps": 30,
+ "length_s": 65.6,
+ "hero": "hero",
+ "home_base": [
+  "beach",
+  "shore"
+ ],
+ "key_numbers": [
+  "4"
+ ],
+ "places": {
+  "beach": {
+   "desc": "one long beach: at the water's edge dark hard wet sand, a foam line advancing and sliding back, waves breaking, shells, a wrack line of seaweed, a pier and a lighthouse far down the coast; up the slope soft dry sand with ruts, the parked trucks, umbrellas, coolers, a grill, a lifeguard tower with a clock, dune fences, sea-oat grass, the ranger board KING TIDE TODAY",
+   "light": "golden late-afternoon sun low over the sea, long shadows up the beach",
+   "time": "4:00-4:30 pm"
+  },
+  "cab": {
+   "desc": "inside the old teal pickup: bench seat, big thin steering wheel, dashboard with a hula dashboard figure, the brass key on a red string in the ignition, a thermos, fishing rods behind the seat",
+   "light": "golden sun through the windshield",
+   "time": "4 pm"
+  },
+  "ramp": {
+   "desc": "the far end of the beach: a wooden boardwalk exit ramp with railings up over the dune to a road, a BEACH EXIT sign, the ranger's sign, his truck",
+   "light": "the same golden sun",
+   "time": "4:30 pm"
+  },
+  "sand": {
+   "desc": "a cutaway slice through the real beach under the trucks: dry loose grains under the chrome truck, packed wet grains under the old truck's track by the water",
+   "light": "the same golden sun on the cut face",
+   "time": "4:30 pm"
+  }
+ },
+ "cast": {
+  "hero": {
+   "role": "the old fisherman (hero)",
+   "body": "#c0392b",
+   "look": "small and thin; red plaid flannel shirt, khaki bucket hat with a curved brim, grey moustache and grey sideburns, suspenders, a brass key on a red string",
+   "lead": true
+  },
+  "chrome": {
+   "role": "the big guy in the chrome pickup (doubter)",
+   "body": "#1f5fbf",
+   "look": "huge and round; royal-blue tank top with white stripes, red cap worn backwards, aviator sunglasses, a gold chain, a big gold watch",
+   "lead": true
+  },
+  "kid": {
+   "role": "the big guy's kid",
+   "body": "#f2a33a",
+   "look": "tiny; orange striped tee, green shorts, a blue bucket and spade",
+   "lead": false
+  },
+  "bud1": {
+   "role": "the big guy's buddy",
+   "body": "#2e9e6b",
+   "look": "tall and thin; green Hawaiian shirt, straw hat",
+   "lead": false
+  },
+  "bud2": {
+   "role": "the big guy's other buddy",
+   "body": "#8e44ad",
+   "look": "short; purple hoodie, sun visor",
+   "lead": false
+  },
+  "ranger": {
+   "role": "the beach ranger",
+   "body": "#8a7a4a",
+   "look": "khaki uniform, a campaign hat with a wide flat brim, a megaphone",
+   "lead": false
+  },
+  "crowd": {
+   "role": "beachgoers on the dune",
+   "body": "#e67e22",
+   "look": "a lifeguard in red, a woman under an umbrella, a guy at a grill, a fisherman",
+   "lead": false
+  }
+ },
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 4.16,
+   "kind": "hook",
+   "text": "With the biggest tide of the year rolling in, he drove his truck straight at the ocean.",
+   "say": {
+    "who": "hero",
+    "verb": "drives straight at",
+    "object": "ocean"
+   },
+   "exaggeration": {
+    "kind": "scale",
+    "what": "a wave as tall as a house rears up in front of the little teal truck as it bounces down the beach straight at it"
+   }
+  },
+  {
+   "t0": 4.5,
+   "t1": 5.5,
+   "kind": "quote",
+   "text": "\"Wrong way, grandpa!\"",
+   "say": {
+    "who": "chrome",
+    "verb": "yells at",
+    "object": "old truck"
+   },
+   "exaggeration": {
+    "kind": "reaction",
+    "what": "he leans so far out of his window that his sunglasses slide down his nose and his gold chain swings"
+   },
+   "speaker": "chrome"
+  },
+  {
+   "t0": 5.76,
+   "t1": 9.86,
+   "kind": "mock",
+   "text": "yells the big guy in the chrome pickup, as every other truck races for the dunes.",
+   "say": {
+    "who": "trucks",
+    "verb": "race for",
+    "object": "dunes"
+   },
+   "exaggeration": {
+    "kind": "mocking crowd",
+    "what": "four trucks race up the beach in a convoy, every driver laughing out of his window, fountains of sand behind them"
+   }
+  },
+  {
+   "t0": 10.1,
+   "t1": 11.14,
+   "kind": "setup",
+   "text": "The old man just says,",
+   "say": {
+    "who": "hero",
+    "verb": "pats",
+    "object": "key"
+   },
+   "exaggeration": {
+    "kind": "reaction",
+    "what": "he doesn't even look up; he pats the brass key on its red string"
+   }
+  },
+  {
+   "t0": 11.4,
+   "t1": 12.16,
+   "kind": "quote",
+   "text": "\"Ocean's the road,\"",
+   "say": {
+    "who": "hero",
+    "verb": "says",
+    "object": "ocean"
+   },
+   "exaggeration": {
+    "kind": "literal figure of speech",
+    "what": "the white foam line ahead runs dead straight like a painted lane line on a road"
+   },
+   "speaker": "hero"
+  },
+  {
+   "t0": 12.52,
+   "t1": 13.98,
+   "kind": "setup",
+   "text": "and rolls along the edge of the foam.",
+   "say": {
+    "who": "old truck",
+    "verb": "rolls along",
+    "object": "foam"
+   },
+   "exaggeration": {
+    "kind": "literal figure of speech",
+    "what": "he drives right on the foam line like a lane marking while a crab scuttles out of his way like a pedestrian"
+   }
+  },
+  {
+   "t0": 14.26,
+   "t1": 17.18,
+   "kind": "mock",
+   "text": "By the next wave, the whole beach calls him the Submarine.",
+   "say": {
+    "who": "crowd",
+    "verb": "mocks",
+    "object": "old truck"
+   },
+   "exaggeration": {
+    "kind": "mocking crowd",
+    "what": "the whole beach on the dune makes periscope hands; one buddy holds up a cooler lid with SUBMARINE scrawled on it"
+   }
+  },
+  {
+   "t0": 17.9,
+   "t1": 19.5,
+   "kind": "quote",
+   "text": "\"Say hi to the fish, Submarine!\"",
+   "say": {
+    "who": "chrome",
+    "verb": "shouts at",
+    "object": "old truck"
+   },
+   "exaggeration": {
+    "kind": "reaction",
+    "what": "he cups his hands and shouts so loud the umbrella behind him flaps"
+   },
+   "speaker": "chrome"
+  },
+  {
+   "t0": 19.88,
+   "t1": 22.98,
+   "kind": "fake_out",
+   "text": "shouts the chrome guy, as a wave swallows the old man's truck.",
+   "say": {
+    "who": "wave",
+    "verb": "swallows",
+    "object": "old truck"
+   },
+   "exaggeration": {
+    "kind": "spectacle",
+    "what": "a wave twice as tall as the truck crashes over it and buries it in foam"
+   }
+  },
+  {
+   "t0": 23.16,
+   "t1": 25.52,
+   "kind": "turn",
+   "text": "But when the foam slides back, he's still rolling.",
+   "say": {
+    "who": "old truck",
+    "verb": "rolls out of",
+    "object": "foam"
+   },
+   "exaggeration": {
+    "kind": "prop as a joke",
+    "what": "wipers flapping, seaweed hanging off the mirror like a wig and a crab riding the hood"
+   }
+  },
+  {
+   "t0": 25.52,
+   "t1": 30.12,
+   "kind": "escalation",
+   "text": "Up by the dunes, the chrome truck guns it, and its giant tires spin.",
+   "say": {
+    "who": "chrome truck",
+    "verb": "spins",
+    "object": "tires"
+   },
+   "exaggeration": {
+    "kind": "spectacle",
+    "what": "a rooster tail of dry sand higher than the truck buries a beach umbrella and the kid's sandcastle"
+   }
+  },
+  {
+   "t0": 30.38,
+   "t1": 32.1,
+   "kind": "count",
+   "text": "At four, they sink to the rims.",
+   "say": {
+    "who": "tires",
+    "verb": "sink to",
+    "object": "rims"
+   },
+   "exaggeration": {
+    "kind": "reaction",
+    "what": "the big guy's jaw drops so fast his sunglasses fall into the sand"
+   }
+  },
+  {
+   "t0": 32.36,
+   "t1": 33.92,
+   "kind": "count",
+   "text": "By ten past, the axles.",
+   "say": {
+    "who": "bud1",
+    "verb": "digs out",
+    "object": "chrome truck"
+   },
+   "exaggeration": {
+    "kind": "mocking crowd",
+    "what": "his buddies dig with a frisbee and a cooler lid, sand flying everywhere, while the clock on the lifeguard tower says 4:10"
+   }
+  },
+  {
+   "t0": 34.2,
+   "t1": 37.3,
+   "kind": "count",
+   "text": "By half past, it's lying on its belly like a beached whale.",
+   "say": {
+    "who": "kid",
+    "verb": "pours water on",
+    "object": "chrome truck"
+   },
+   "exaggeration": {
+    "kind": "literal figure of speech",
+    "what": "a kid pours a bucket of water over the hood like rescuing a beached whale"
+   }
+  },
+  {
+   "t0": 37.64,
+   "t1": 41.54,
+   "kind": "turn",
+   "text": "The old man rolls up the exit ramp as the last strip of hard sand disappears.",
+   "say": {
+    "who": "old truck",
+    "verb": "rolls up",
+    "object": "exit ramp"
+   },
+   "exaggeration": {
+    "kind": "spectacle",
+    "what": "a wave wipes out the last strip of sand right behind his rear tires"
+   }
+  },
+  {
+   "t0": 42.02,
+   "t1": 46.14,
+   "kind": "you_see",
+   "text": "You see, dry sand is tiny loose balls that roll out from under a tire.",
+   "say": {
+    "who": "narrator",
+    "verb": "shows",
+    "object": "dry sand"
+   },
+   "exaggeration": {
+    "kind": "scale",
+    "what": "grains as big as marbles roll out from under the tread like ball bearings"
+   }
+  },
+  {
+   "t0": 46.46,
+   "t1": 50.36,
+   "kind": "mechanism",
+   "text": "But wet sand is glued grain to grain by tiny bridges of water.",
+   "say": {
+    "who": "narrator",
+    "verb": "shows",
+    "object": "wet sand"
+   },
+   "exaggeration": {
+    "kind": "scale",
+    "what": "water bridges glint between giant grains like threads of glass"
+   }
+  },
+  {
+   "t0": 50.68,
+   "t1": 52.6,
+   "kind": "question",
+   "text": "Ever built a sandcastle with dry sand?",
+   "say": {
+    "who": "kid",
+    "verb": "flips",
+    "object": "bucket"
+   },
+   "exaggeration": {
+    "kind": "reaction",
+    "what": "the dry tower slumps into a heap the instant the bucket lifts and the kid's face falls"
+   }
+  },
+  {
+   "t0": 52.86,
+   "t1": 56.08,
+   "kind": "comparison",
+   "text": "It pours away, but damp sand stands up like a brick.",
+   "say": {
+    "who": "kid",
+    "verb": "knocks on",
+    "object": "sandcastle"
+   },
+   "exaggeration": {
+    "kind": "literal figure of speech",
+    "what": "the kid knocks on the damp tower and it clonks like a brick"
+   }
+  },
+  {
+   "t0": 56.4,
+   "t1": 60.48,
+   "kind": "real_tag",
+   "text": "Rangers really tell beach drivers to stay on the hard sand below the high tide line.",
+   "say": {
+    "who": "ranger",
+    "verb": "taps",
+    "object": "sign"
+   },
+   "exaggeration": {
+    "kind": "prop as a joke",
+    "what": "the ranger taps the sign with his megaphone while the old man sips coffee from his thermos cap beside him"
+   }
+  },
+  {
+   "t0": 60.76,
+   "t1": 64.68,
+   "kind": "payoff",
+   "text": "And as a wave rolls over the chrome roof, the beach finally gets its submarine.",
+   "say": {
+    "who": "wave",
+    "verb": "rolls over",
+    "object": "chrome truck"
+   },
+   "exaggeration": {
+    "kind": "spectacle",
+    "what": "the wave rolls right over the chrome roof; only the antenna with the big guy's red cap sticks up like a periscope"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "t0": 0.0,
+   "t1": 2.2,
+   "place": "beach",
+   "size": "MCU",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "old truck",
+    "ocean",
+    "wave",
+    "key"
+   ],
+   "face": true,
+   "in": {
+    "type": "open"
+   },
+   "action": [
+    "0.0 already rolling: through the open side window the old man hauls the wheel toward the sea, the truck bouncing on the slope, the brass key on its red string swinging from the ignition",
+    "1.0 through the windshield a big wave rears up ahead; sand sprays off the front tire past the door",
+    "1.8 he leans forward over the wheel, eyes on the water"
+   ],
+   "text": [
+    "KING TIDE TODAY on the ranger board sliding past behind"
+   ],
+   "cam": "tracking alongside the moving truck at door height, arcing forward toward the windshield (moving at frame 1)",
+   "fast": [
+    "old truck"
+   ]
+  },
+  {
+   "id": "S2",
+   "t0": 2.2,
+   "t1": 4.4,
+   "place": "beach",
+   "size": "WS",
+   "kind": "story",
+   "subject": "old truck",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "old truck",
+    "ocean",
+    "wave",
+    "trucks",
+    "dunes"
+   ],
+   "face": false,
+   "in": {
+    "type": "move"
+   },
+   "action": [
+    "2.2 the camera cranes up and back off the cab: the little teal truck bounces down the beach straight at the surf",
+    "3.0 a wave as tall as a house rears up ahead of it",
+    "3.8 behind, a line of trucks turns the other way, up toward the dunes"
+   ],
+   "text": [
+    "KING TIDE TODAY / HIGH TIDE 4:40 on the ranger board"
+   ],
+   "cam": "crane up and back from the cab to a high wide, eased, landing on the ocean on 'ocean'",
+   "angle": [
+    "high"
+   ],
+   "fast": [
+    "hero",
+    "old truck"
+   ]
+  },
+  {
+   "id": "S3",
+   "t0": 4.4,
+   "t1": 7.4,
+   "place": "beach",
+   "size": "MS",
+   "kind": "story",
+   "subject": "chrome",
+   "cast": [
+    "chrome",
+    "hero"
+   ],
+   "objects": [
+    "chrome truck",
+    "old truck"
+   ],
+   "face": true,
+   "in": {
+    "type": "cut"
+   },
+   "action": [
+    "4.4 the big guy leans out of his giant chrome pickup's window, arm out, pointing down the beach",
+    "4.5 he yells 'Wrong way, grandpa!' (lip-sync), sunglasses sliding down his nose",
+    "6.0 far below by the water the little teal truck rolls on; he laughs, slapping his door",
+    "6.9 he ducks back in and grabs the wheel"
+   ],
+   "text": [
+    "BEAST on the chrome tailgate"
+   ],
+   "cam": "whip from the shore up to the dunes landing on him, then a slow push in (the old truck stays small in the background)"
+  },
+  {
+   "id": "S4",
+   "t0": 7.4,
+   "t1": 10.0,
+   "place": "beach",
+   "size": "WS",
+   "kind": "story",
+   "subject": "chrome truck",
+   "cast": [
+    "chrome",
+    "bud1",
+    "bud2",
+    "crowd"
+   ],
+   "objects": [
+    "chrome truck",
+    "trucks",
+    "dunes"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "7.4 the chrome truck roars up the soft sand with three other trucks in a convoy, sand fountaining off every wheel",
+    "8.4 every driver laughs out of his window",
+    "9.4 they pull up by the dunes where the crowd stands under umbrellas, waving them in"
+   ],
+   "text": [
+    "KING TIDE TODAY / HIGH TIDE 4:40 on the ranger board"
+   ],
+   "cam": "glide alongside the convoy, then rise to frame the dunes on 'dunes'",
+   "fast": [
+    "bud1",
+    "chrome",
+    "chrome truck",
+    "crowd",
+    "crowd#3",
+    "crowd#4",
+    "trucks",
+    "antenna",
+    "tires"
+   ]
+  },
+  {
+   "id": "S5",
+   "t0": 10.0,
+   "t1": 12.4,
+   "place": "cab",
+   "size": "CU",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "key",
+    "old truck",
+    "ocean"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "10.0 in his cab, 3/4 from the passenger side, he doesn't look up; he pats the brass key on its red string",
+    "11.4 deadpan, he says 'Ocean's the road' (lip-sync)",
+    "12.0 he turns the wheel toward the foam"
+   ],
+   "text": [],
+   "cam": "slow push in on his face, the sea bright through the windshield"
+  },
+  {
+   "id": "S6",
+   "t0": 12.4,
+   "t1": 14.2,
+   "place": "beach",
+   "size": "WS",
+   "kind": "story",
+   "subject": "old truck",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "old truck",
+    "foam",
+    "ocean"
+   ],
+   "face": false,
+   "in": {
+    "type": "through"
+   },
+   "action": [
+    "12.4 the camera pulls out through the windshield: the truck turns and rolls along the edge of the foam, tires on the dark wet sand",
+    "13.2 the foam line runs dead straight ahead like a painted lane line; a crab scuttles out of the way"
+   ],
+   "text": [],
+   "cam": "pull out through the windshield, then low tracking alongside at sand height",
+   "angle": [
+    "low"
+   ],
+   "fast": [
+    "old truck"
+   ]
+  },
+  {
+   "id": "S7",
+   "t0": 14.2,
+   "t1": 15.9,
+   "place": "beach",
+   "size": "MS",
+   "kind": "reaction",
+   "subject": "bud1",
+   "cast": [
+    "bud1",
+    "bud2",
+    "crowd"
+   ],
+   "objects": [
+    "beach",
+    "old truck"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "14.2 on the dune the buddies and the crowd point down the beach and laugh",
+    "15.0 one buddy makes periscope hands at his eyes; the crowd copies him in a row"
+   ],
+   "text": [],
+   "cam": "whip up to the dunes, then drift right along the laughing crowd"
+  },
+  {
+   "id": "S8",
+   "t0": 15.9,
+   "t1": 17.6,
+   "place": "beach",
+   "size": "MS",
+   "kind": "reaction",
+   "subject": "bud2",
+   "cast": [
+    "bud1",
+    "bud2",
+    "crowd",
+    "chrome"
+   ],
+   "objects": [
+    "cooler lid",
+    "dunes"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "15.9 the second buddy holds up a cooler lid with SUBMARINE scrawled on it in marker",
+    "16.6 the whole crowd cheers 'Submarine' as he waves it"
+   ],
+   "text": [
+    "SUBMARINE on the cooler lid"
+   ],
+   "cam": "glide on to the buddy and push in on the lid, landing on 'Submarine'"
+  },
+  {
+   "id": "S9",
+   "t0": 17.6,
+   "t1": 20.8,
+   "place": "beach",
+   "size": "MCU",
+   "kind": "story",
+   "subject": "chrome",
+   "cast": [
+    "chrome",
+    "hero"
+   ],
+   "objects": [
+    "chrome truck",
+    "old truck",
+    "wave"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "17.6 the big guy stands on his running board and cups his hands",
+    "17.9 he shouts 'Say hi to the fish, Submarine!' (lip-sync), the umbrella behind him flapping",
+    "19.9 far below, a huge wave rises behind the little teal truck; he points and laughs"
+   ],
+   "text": [],
+   "cam": "push in on him, then drift so the old truck and the wave stay in frame behind his shoulder"
+  },
+  {
+   "id": "S10",
+   "t0": 20.8,
+   "t1": 22.0,
+   "place": "beach",
+   "size": "WS",
+   "kind": "story",
+   "subject": "wave",
+   "cast": [],
+   "objects": [
+    "wave",
+    "old truck",
+    "foam"
+   ],
+   "face": false,
+   "in": {
+    "type": "cut"
+   },
+   "action": [
+    "20.8 low by the water: a wave twice as tall as the truck curls over it",
+    "21.4 it crashes down and buries the truck in foam; spray flies up"
+   ],
+   "text": [],
+   "cam": "low, pushing in, short shake on the crash",
+   "angle": [
+    "low"
+   ],
+   "punch": true,
+   "fast": [
+    "wave",
+    "foam"
+   ]
+  },
+  {
+   "id": "S11",
+   "t0": 22.0,
+   "t1": 23.1,
+   "place": "cab",
+   "size": "CU",
+   "kind": "reaction",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "old truck",
+    "foam",
+    "wipers"
+   ],
+   "face": true,
+   "in": {
+    "type": "cut"
+   },
+   "action": [
+    "22.0 inside, the windshield is solid foam; the old man calmly flicks the wipers on",
+    "22.6 the wipers sweep, he keeps both hands on the wheel"
+   ],
+   "text": [],
+   "cam": "slow push in",
+   "punch": true
+  },
+  {
+   "id": "S12",
+   "t0": 23.1,
+   "t1": 25.5,
+   "place": "beach",
+   "size": "WS",
+   "kind": "story",
+   "subject": "old truck",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "old truck",
+    "foam"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "23.1 the camera pulls out through the windshield as the foam slides back off the beach",
+    "23.8 the teal truck is still rolling, water pouring out of its doors, wipers flapping",
+    "24.6 seaweed hangs off the mirror like a wig and a crab rides the hood"
+   ],
+   "text": [],
+   "cam": "pull out through the windshield, then track alongside",
+   "fast": [
+    "old truck",
+    "foam"
+   ]
+  },
+  {
+   "id": "S13",
+   "t0": 25.5,
+   "t1": 27.6,
+   "place": "beach",
+   "size": "MS",
+   "kind": "reaction",
+   "subject": "chrome",
+   "cast": [
+    "chrome"
+   ],
+   "objects": [
+    "chrome truck"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "25.5 in his cab the big guy's jaw drops, sunglasses sliding",
+    "26.5 he sets his jaw, grips the wheel with both hands and leans back to floor it"
+   ],
+   "text": [],
+   "cam": "whip up to the dunes, push in through his window"
+  },
+  {
+   "id": "S14",
+   "t0": 27.6,
+   "t1": 30.3,
+   "place": "beach",
+   "size": "FS",
+   "kind": "story",
+   "subject": "tires",
+   "cast": [
+    "chrome",
+    "kid"
+   ],
+   "objects": [
+    "chrome truck",
+    "tires",
+    "sandcastle",
+    "umbrella"
+   ],
+   "face": true,
+   "in": {
+    "type": "cut"
+   },
+   "action": [
+    "27.6 low beside the giant rear tire as it spins",
+    "28.2 a rooster tail of dry sand flies higher than the truck",
+    "29.2 it buries a beach umbrella and the kid's sandcastle; the kid ducks"
+   ],
+   "text": [],
+   "cam": "low glide back along the truck, short shake on the spin",
+   "angle": [
+    "low"
+   ],
+   "punch": true,
+   "fast": [
+    "tires",
+    "sand"
+   ]
+  },
+  {
+   "id": "S15",
+   "t0": 30.3,
+   "t1": 32.3,
+   "place": "beach",
+   "size": "CU",
+   "kind": "insert",
+   "subject": "tires",
+   "cast": [
+    "chrome"
+   ],
+   "objects": [
+    "chrome truck",
+    "tires",
+    "rims",
+    "watch",
+    "sunglasses"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "30.3 low insert: the giant tire sunk to its rim in dry sand",
+    "30.9 the big guy's hand slaps the fender; his gold watch reads 4:00",
+    "31.6 his sunglasses drop into the sand beside the tire"
+   ],
+   "text": [
+    "4:00 on his gold watch"
+   ],
+   "cam": "slow push in on the rim",
+   "time_jump": true
+  },
+  {
+   "id": "S16",
+   "t0": 32.3,
+   "t1": 34.1,
+   "place": "beach",
+   "size": "FS",
+   "kind": "story",
+   "subject": "chrome truck",
+   "cast": [
+    "chrome",
+    "bud1",
+    "bud2"
+   ],
+   "objects": [
+    "chrome truck",
+    "axles",
+    "clock",
+    "frisbee",
+    "cooler lid"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "32.3 buried to the axles; the buddies dig with a frisbee and a cooler lid, sand flying",
+    "33.2 the big guy shoves at the bumper"
+   ],
+   "text": [
+    "4:10 on the lifeguard tower clock"
+   ],
+   "cam": "drift left along the dig",
+   "time_jump": true
+  },
+  {
+   "id": "S17",
+   "t0": 34.1,
+   "t1": 37.5,
+   "place": "beach",
+   "size": "WS",
+   "kind": "story",
+   "subject": "chrome truck",
+   "cast": [
+    "chrome",
+    "kid",
+    "bud1",
+    "bud2"
+   ],
+   "objects": [
+    "chrome truck",
+    "bucket",
+    "foam",
+    "clock"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "34.1 high: the chrome truck lies on its belly in the sand like a beached whale",
+    "35.0 the kid pours a bucket of water over its hood like rescuing a whale",
+    "36.2 the first foam slides up the beach toward it; the big guy sits on the hood with his head in his hands"
+   ],
+   "text": [
+    "4:30 on the lifeguard tower clock"
+   ],
+   "cam": "slow crane down toward the truck",
+   "angle": [
+    "high"
+   ],
+   "time_jump": true
+  },
+  {
+   "id": "S18",
+   "t0": 37.5,
+   "t1": 39.9,
+   "place": "ramp",
+   "size": "WS",
+   "kind": "story",
+   "subject": "old truck",
+   "cast": [],
+   "objects": [
+    "old truck",
+    "exit ramp",
+    "strip",
+    "foam"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "37.5 at the far end of the beach the teal truck rolls along a narrowing strip of dark sand between the foam and the dune",
+    "38.8 it swings onto the wooden exit ramp"
+   ],
+   "text": [
+    "BEACH EXIT on the ramp sign"
+   ],
+   "cam": "track alongside, then turn with the truck onto the ramp",
+   "fast": [
+    "old truck"
+   ]
+  },
+  {
+   "id": "S19",
+   "t0": 39.9,
+   "t1": 42.1,
+   "place": "ramp",
+   "size": "MS",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "old truck",
+    "exit ramp",
+    "strip",
+    "wave",
+    "key"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "39.9 the truck climbs the ramp; the old man tips his bucket hat up toward the ranger on the dune top (off screen)",
+    "40.8 behind the rear tires a wave washes over the last strip of sand",
+    "41.6 he pats the brass key on its red string"
+   ],
+   "text": [
+    "BEACH EXIT on the ramp sign"
+   ],
+   "cam": "ahead of the climbing truck, locked to it so it rises with the truck; the beach and the wave behind it; a quick pan on the wave",
+   "fast": [
+    "old truck",
+    "wave"
+   ]
+  },
+  {
+   "id": "S20",
+   "t0": 42.1,
+   "t1": 44.2,
+   "place": "sand",
+   "size": "MS",
+   "kind": "cutaway",
+   "subject": "tires",
+   "cast": [
+    "chrome"
+   ],
+   "objects": [
+    "chrome truck",
+    "tires",
+    "dry sand"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "42.1 a slice cut through the beach under the chrome truck: the tire sits deep in loose dry grains while the big guy kneels above, digging",
+    "43.4 the grains slide away under the tread"
+   ],
+   "text": [],
+   "cam": "slow push in on the slice"
+  },
+  {
+   "id": "S21",
+   "t0": 44.2,
+   "t1": 46.4,
+   "place": "sand",
+   "size": "ECU",
+   "kind": "insert",
+   "subject": "dry sand",
+   "cast": [],
+   "objects": [
+    "dry sand",
+    "tires"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "44.2 grains big as marbles roll out from under the tread like ball bearings as the tire turns",
+    "45.4 the tire sinks a little more"
+   ],
+   "text": [],
+   "cam": "push in close on the tread",
+   "fast": [
+    "dry sand",
+    "tires"
+   ]
+  },
+  {
+   "id": "S22",
+   "t0": 46.4,
+   "t1": 48.6,
+   "place": "sand",
+   "size": "MS",
+   "kind": "cutaway",
+   "subject": "wet sand",
+   "cast": [],
+   "objects": [
+    "wet sand",
+    "foam",
+    "old truck"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "46.4 the camera glides along the slice down the beach to the wet strip: the old truck's tire track is barely a dent on top",
+    "47.4 below it the dark grains sit packed tight, glinting with water"
+   ],
+   "text": [],
+   "cam": "glide along the slice toward the water"
+  },
+  {
+   "id": "S23",
+   "t0": 48.6,
+   "t1": 50.5,
+   "place": "sand",
+   "size": "ECU",
+   "kind": "insert",
+   "subject": "wet sand",
+   "cast": [],
+   "objects": [
+    "wet sand",
+    "water bridges"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "48.6 tiny bridges of water stretch between the grains like threads of glass",
+    "49.5 a pebble presses down and the bridges hold"
+   ],
+   "text": [],
+   "cam": "push in on the grains"
+  },
+  {
+   "id": "S24",
+   "t0": 50.5,
+   "t1": 52.8,
+   "place": "beach",
+   "size": "MS",
+   "kind": "story",
+   "subject": "kid",
+   "cast": [
+    "kid",
+    "chrome"
+   ],
+   "objects": [
+    "bucket",
+    "dry sand",
+    "sandcastle",
+    "chrome truck"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "50.5 by the stuck truck the kid flips his bucket of dry sand",
+    "51.6 he lifts it and the tower slumps into a heap; his face falls"
+   ],
+   "text": [],
+   "cam": "slow push in"
+  },
+  {
+   "id": "S25",
+   "t0": 52.8,
+   "t1": 56.3,
+   "place": "beach",
+   "size": "MCU",
+   "kind": "story",
+   "subject": "kid",
+   "cast": [
+    "kid",
+    "chrome"
+   ],
+   "objects": [
+    "bucket",
+    "wet sand",
+    "sandcastle",
+    "foam"
+   ],
+   "face": true,
+   "in": {
+    "type": "move"
+   },
+   "action": [
+    "52.8 he scoops dark wet sand from the foam edge and packs the bucket",
+    "54.2 he flips it and lifts: a tall tower stands",
+    "55.6 he knocks on it and it clonks like a brick; the big guy stares down at it"
+   ],
+   "text": [],
+   "cam": "drift left with the kid to the foam edge and back, push in on the tower"
+  },
+  {
+   "id": "S26",
+   "t0": 56.3,
+   "t1": 58.5,
+   "place": "ramp",
+   "size": "MS",
+   "kind": "story",
+   "subject": "ranger",
+   "cast": [
+    "ranger",
+    "hero"
+   ],
+   "objects": [
+    "sign",
+    "megaphone",
+    "thermos",
+    "old truck"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "56.3 at the top of the ramp the ranger taps his sign with his megaphone",
+    "57.4 the old man, leaning on his truck, sips coffee from his thermos cap and nods"
+   ],
+   "text": [
+    "DRIVE ON HARD SAND BELOW HIGH TIDE LINE on the ranger sign"
+   ],
+   "cam": "slow push in on the sign and the two of them"
+  },
+  {
+   "id": "S27",
+   "t0": 58.5,
+   "t1": 60.7,
+   "place": "ramp",
+   "size": "WS",
+   "kind": "aerial",
+   "subject": "ocean",
+   "cast": [
+    "ranger",
+    "hero"
+   ],
+   "objects": [
+    "ocean",
+    "beach",
+    "chrome truck",
+    "trucks"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "58.5 from the top of the ramp the whole beach: the water is up to the dunes",
+    "59.4 foam swirls around the stuck chrome truck and three other bogged trucks; people scramble up the dune"
+   ],
+   "text": [],
+   "cam": "crane up over the sign to the high wide",
+   "angle": [
+    "high"
+   ]
+  },
+  {
+   "id": "S28",
+   "t0": 60.7,
+   "t1": 62.8,
+   "place": "beach",
+   "size": "FS",
+   "kind": "story",
+   "subject": "chrome",
+   "cast": [
+    "chrome",
+    "bud1",
+    "bud2"
+   ],
+   "objects": [
+    "chrome truck",
+    "wave"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "60.7 a big wave rears up behind the chrome truck",
+    "61.3 the big guy leaps off the roof into his buddies' arms on the dune; his red cap stays hooked on the antenna"
+   ],
+   "text": [],
+   "cam": "low, pushing in",
+   "angle": [
+    "low"
+   ],
+   "fast": [
+    "wave",
+    "chrome"
+   ]
+  },
+  {
+   "id": "S29",
+   "t0": 62.8,
+   "t1": 65.6,
+   "place": "beach",
+   "size": "WS",
+   "kind": "payoff",
+   "subject": "chrome truck",
+   "cast": [
+    "chrome",
+    "kid",
+    "bud1",
+    "bud2",
+    "crowd"
+   ],
+   "objects": [
+    "wave",
+    "chrome truck",
+    "antenna"
+   ],
+   "face": false,
+   "in": {
+    "type": "move"
+   },
+   "action": [
+    "62.8 the wave rolls right over the chrome roof",
+    "63.6 only the antenna with the red cap sticks up out of the foam like a periscope",
+    "64.4 on 'submarine' the spray bursts; the whole crowd on the dune laughs and points"
+   ],
+   "text": [],
+   "cam": "crane up and back from the dune to frame the wave and the crowd, moving to the end",
+   "fast": [
+    "wave"
+   ]
+  }
+ ],
+ "ending": {
+  "event": "a wave rolls over the chrome truck's roof; only its antenna with the red cap sticks up like a periscope",
+  "t": 64.38,
+  "objects": [
+   "wave",
+   "chrome truck",
+   "antenna"
+  ]
+ }
+}
