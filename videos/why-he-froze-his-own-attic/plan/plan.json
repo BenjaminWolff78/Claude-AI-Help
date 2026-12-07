@@ -1,0 +1,1942 @@
+{
+ "title": "Why He Froze His Own Attic",
+ "fps": 30,
+ "length_s": 62.66,
+ "hero": "hero",
+ "home_base": [
+  "street"
+ ],
+ "key_numbers": [
+  "30",
+  "3",
+  "10"
+ ],
+ "places": {
+  "hero_eave": {
+   "desc": "the hero's side eave close up: the builder up his ladder at the cold roof edge, snow even right to the edge, no icicles, the soffit vents open",
+   "light": "pink sunset",
+   "time": "sunset"
+  },
+  "street": {
+   "desc": "a short snowy suburban street, FROSTBITE LANE: the hero's narrow blue two-storey house with a steep roof, gable vent and a white picket fence, and right beside it the neighbor's wide yellow house with a low roof, a long gutter over the driveway, a porch with a clock, a lawn chair; the red BIGHORN pickup parked under the gutter; mailboxes, a snow stake, a streetlight, a water tower and hills behind, other houses down the street",
+   "light": "one sun or lamp per time of day: amber dusk before the storm, blue night with snow, cold white morning, high noon, low 2 pm sun, pink sunset, 3 a.m. orange streetlight",
+   "time": "dusk; night; 10 am; noon; 2 pm; sunset; 3 a.m."
+  },
+  "hero_attic": {
+   "desc": "the hero's narrow attic: steep rafters, a gable vent with slats, a floor hatch, joists filled with pink PINK CLOUD rolls, a stack of rolls with a delivery tag, a bare bulb, a thermometer on a post, cobwebs with two spiders",
+   "light": "cold blue moonlight through the vent slats and a warm bare bulb by the hatch",
+   "time": "night"
+  },
+  "neighbor_kitchen": {
+   "desc": "the neighbor's warm kitchen: a round wall thermostat by the window, a radiator, a table with a bowl of soup under a hanging ceiling light, a stove, a wall clock with a pendulum, a cat on the counter",
+   "light": "warm tungsten ceiling light over the table",
+   "time": "evening; dinner; 3 a.m."
+  },
+  "neighbor_attic": {
+   "desc": "the neighbor's hot attic: low rafters, a heating duct blowing hot air, planter boxes of tall tomato plants, a watering can, a thermometer, a desk fan, steam leaking up between the roof boards",
+   "light": "hot orange glow from the duct and a grow lamp",
+   "time": "late morning"
+  },
+  "roof_section": {
+   "desc": "a dollhouse cutaway slice through a house: living room or kitchen below, the attic above, the roof deck under a thick layer of snow, the cold eave overhang past the wall with a gutter and icicles; the hero's house (frosty attic, pink layer) and the neighbor's (hot attic, tomatoes, ice dam)",
+   "light": "warm orange glow inside the house, cold blue daylight outside the cut",
+   "time": "evening"
+  }
+ },
+ "cast": {
+  "hero": {
+   "role": "the calm guy who freezes his attic (hero)",
+   "body": "#e07a2c",
+   "look": "thin and upright; orange parka with a fur-trimmed hood down, a dark teal knit beanie with a big pompom, round glasses, thick grey gloves, snow boots",
+   "lead": true
+  },
+  "neighbor": {
+   "role": "the loud neighbor with the warm attic (doubter)",
+   "body": "#2f8fd8",
+   "look": "round and big; bright blue Hawaiian shirt with white flowers, khaki shorts, flip-flops, sunglasses pushed up on his head, a coffee mug",
+   "lead": true
+  },
+  "kid": {
+   "role": "a neighborhood kid",
+   "body": "#3fa34d",
+   "look": "tiny; green puffy snowsuit, red mittens, a sled",
+   "lead": false
+  },
+  "granny": {
+   "role": "the old lady across the street",
+   "body": "#8e4fb0",
+   "look": "small and bent; purple long coat, white bun of hair, a shopping bag",
+   "lead": false
+  },
+  "mailman": {
+   "role": "the mailman",
+   "body": "#24406e",
+   "look": "navy uniform jacket, cap with a badge, a big brown mailbag over the shoulder",
+   "lead": false
+  },
+  "builder": {
+   "role": "a builder (the authority line)",
+   "body": "#4a7a3a",
+   "look": "olive work jacket, yellow hard hat, tool belt with a tape measure, two thermometers",
+   "lead": false
+  }
+ },
+ "lines": [
+  {
+   "t0": 0.0,
+   "t1": 3.66,
+   "kind": "hook",
+   "text": "He spent the night before the blizzard blowing freezing air into his own attic.",
+   "say": {
+    "who": "hero",
+    "verb": "blows",
+    "object": "fan"
+   },
+   "exaggeration": {
+    "kind": "spectacle",
+    "what": "a white plume of frost blasts out of the fan into the gable vent, crystals growing on the siding around it"
+   }
+  },
+  {
+   "t0": 3.8,
+   "t1": 5.9,
+   "kind": "setup",
+   "text": "His neighbor parks a new pickup under his gutter",
+   "say": {
+    "who": "neighbor",
+    "verb": "parks",
+    "object": "pickup"
+   },
+   "exaggeration": {
+    "kind": "prop as a joke",
+    "what": "a brand-new red pickup with a giant dealer bow on the hood, parked exactly under the gutter"
+   }
+  },
+  {
+   "t0": 5.9,
+   "t1": 6.98,
+   "kind": "setup",
+   "text": "and cranks the heat.",
+   "say": {
+    "who": "neighbor",
+    "verb": "cranks",
+    "object": "thermostat"
+   },
+   "exaggeration": {
+    "kind": "scale",
+    "what": "he spins the dial so hard it whirs past 90 and the radiator glows orange"
+   }
+  },
+  {
+   "t0": 7.26,
+   "t1": 9.12,
+   "kind": "quote",
+   "text": "\"Building a freezer?\" the neighbor laughs.",
+   "say": {
+    "who": "neighbor",
+    "verb": "laughs at",
+    "object": "hero"
+   },
+   "exaggeration": {
+    "kind": "reaction",
+    "what": "he laughs so hard his coffee sloshes out of the mug over the fence"
+   },
+   "speaker": "neighbor"
+  },
+  {
+   "t0": 9.36,
+   "t1": 11.42,
+   "kind": "quote",
+   "text": "\"Heat stays downstairs,\" says the guy.",
+   "say": {
+    "who": "hero",
+    "verb": "points at",
+    "object": "house"
+   },
+   "exaggeration": {
+    "kind": "reaction",
+    "what": "the hero doesn't even turn round: one calm finger points down at his house"
+   },
+   "speaker": "hero"
+  },
+  {
+   "t0": 11.64,
+   "t1": 14.56,
+   "kind": "setup",
+   "text": "So he stuffs thirty rolls of pink insulation under his feet.",
+   "say": {
+    "who": "hero",
+    "verb": "stuffs",
+    "object": "insulation"
+   },
+   "exaggeration": {
+    "kind": "scale",
+    "what": "a mountain of thirty pink rolls, and the fluff swells up to his knees"
+   }
+  },
+  {
+   "t0": 14.82,
+   "t1": 16.22,
+   "kind": "setup",
+   "text": "He pops open every vent",
+   "say": {
+    "who": "hero",
+    "verb": "pops",
+    "object": "vent"
+   },
+   "exaggeration": {
+    "kind": "spectacle",
+    "what": "every vent on the house pops open one after another like popcorn"
+   }
+  },
+  {
+   "t0": 16.22,
+   "t1": 17.78,
+   "kind": "setup",
+   "text": "and wedges a fan in the hatch.",
+   "say": {
+    "who": "hero",
+    "verb": "wedges",
+    "object": "fan"
+   },
+   "exaggeration": {
+    "kind": "prop as a joke",
+    "what": "the fan is so strong his beanie pompom streams straight up"
+   }
+  },
+  {
+   "t0": 18.1,
+   "t1": 21.42,
+   "kind": "escalation",
+   "text": "His attic gets so cold the spiders start wearing scarves.",
+   "say": {
+    "who": "spiders",
+    "verb": "wear",
+    "object": "scarves"
+   },
+   "exaggeration": {
+    "kind": "literal figure of speech",
+    "what": "two spiders in tiny striped scarves shiver in a frozen web"
+   }
+  },
+  {
+   "t0": 21.58,
+   "t1": 24.34,
+   "kind": "time_jump",
+   "text": "By morning, three feet of snow covers every roof.",
+   "say": {
+    "who": "snow",
+    "verb": "covers",
+    "object": "roof"
+   },
+   "exaggeration": {
+    "kind": "scale",
+    "what": "the snow stake reads 3 FT and the mailboxes are buried to their flags"
+   }
+  },
+  {
+   "t0": 24.52,
+   "t1": 26.26,
+   "kind": "mock",
+   "text": "The whole street calls him the Snowman.",
+   "say": {
+    "who": "kid",
+    "verb": "laughs at",
+    "object": "hero"
+   },
+   "exaggeration": {
+    "kind": "mocking crowd",
+    "what": "the kids built a snowman in an orange beanie holding a toy fan, with a SNOWMAN sign"
+   }
+  },
+  {
+   "t0": 26.42,
+   "t1": 28.8,
+   "kind": "fake_out",
+   "text": "But by ten, the neighbor's roof steams clean.",
+   "say": {
+    "who": "roof",
+    "verb": "steams",
+    "object": "steam"
+   },
+   "exaggeration": {
+    "kind": "spectacle",
+    "what": "his whole roof steams like a kettle and the snow slides off in one sheet"
+   }
+  },
+  {
+   "t0": 28.8,
+   "t1": 30.82,
+   "kind": "quote",
+   "text": "\"Mine shovels itself, Snowman!\"",
+   "say": {
+    "who": "neighbor",
+    "verb": "mocks",
+    "object": "hero"
+   },
+   "exaggeration": {
+    "kind": "reaction",
+    "what": "he lounges in a lawn chair in shorts and flip-flops on a bare driveway while the hero shovels a snow wall"
+   },
+   "speaker": "neighbor"
+  },
+  {
+   "t0": 31.22,
+   "t1": 33.96,
+   "kind": "escalation",
+   "text": "His attic is so toasty he's growing tomatoes up there.",
+   "say": {
+    "who": "neighbor",
+    "verb": "waters",
+    "object": "tomatoes"
+   },
+   "exaggeration": {
+    "kind": "literal figure of speech",
+    "what": "a straw hat, a watering can and a row of fat red tomatoes in the attic"
+   }
+  },
+  {
+   "t0": 34.12,
+   "t1": 37.2,
+   "kind": "escalation",
+   "text": "By noon, his icicles are as long as baseball bats.",
+   "say": {
+    "who": "icicles",
+    "verb": "grow",
+    "object": "icicles"
+   },
+   "exaggeration": {
+    "kind": "literal figure of speech",
+    "what": "he snaps one off and swings it like a bat at a snowball"
+   }
+  },
+  {
+   "t0": 37.38,
+   "t1": 39.8,
+   "kind": "escalation",
+   "text": "By two, the mailman has to limbo under them.",
+   "say": {
+    "who": "mailman",
+    "verb": "limbos under",
+    "object": "icicles"
+   },
+   "exaggeration": {
+    "kind": "literal figure of speech",
+    "what": "the mailman bends over backwards under the icicles with the mail in his teeth"
+   }
+  },
+  {
+   "t0": 39.96,
+   "t1": 42.8,
+   "kind": "escalation",
+   "text": "And by dinner, his ceiling light is dripping into his soup.",
+   "say": {
+    "who": "ceiling light",
+    "verb": "drips into",
+    "object": "soup"
+   },
+   "exaggeration": {
+    "kind": "reaction",
+    "what": "a fat drop plops into the soup and splashes his face"
+   }
+  },
+  {
+   "t0": 43.02,
+   "t1": 45.8,
+   "kind": "you_see",
+   "text": "You see, his warm attic melts the snow from underneath.",
+   "say": {
+    "who": "attic",
+    "verb": "melts",
+    "object": "snow"
+   },
+   "exaggeration": {
+    "kind": "scale",
+    "what": "the house opens like a dollhouse; heat waves rise and the snow sags from underneath"
+   }
+  },
+  {
+   "t0": 46.14,
+   "t1": 49.16,
+   "kind": "mechanism",
+   "text": "The water runs to the frozen edge and freezes into a dam.",
+   "say": {
+    "who": "water",
+    "verb": "runs to",
+    "object": "ice dam"
+   },
+   "exaggeration": {
+    "kind": "scale",
+    "what": "one drop the size of a marble rides down the roof and freezes into a growing ice wall"
+   }
+  },
+  {
+   "t0": 49.42,
+   "t1": 51.84,
+   "kind": "mechanism",
+   "text": "So everything behind it leaks under his shingles.",
+   "say": {
+    "who": "water",
+    "verb": "leaks under",
+    "object": "shingles"
+   },
+   "exaggeration": {
+    "kind": "prop as a joke",
+    "what": "the water sneaks under the shingles and drips right into the ceiling light over his soup"
+   }
+  },
+  {
+   "t0": 52.04,
+   "t1": 54.9,
+   "kind": "comparison",
+   "text": "Ever seen snow melt off a car's hood but stay on its roof?",
+   "say": {
+    "who": "hero",
+    "verb": "touches",
+    "object": "hood"
+   },
+   "exaggeration": {
+    "kind": "reaction",
+    "what": "the hood hisses and steams under his glove while the cab roof wears a snow hat"
+   }
+  },
+  {
+   "t0": 55.1,
+   "t1": 58.68,
+   "kind": "real_tag",
+   "text": "Builders really say the trick is a roof as cold as the air outside.",
+   "say": {
+    "who": "builder",
+    "verb": "holds up",
+    "object": "thermometers"
+   },
+   "exaggeration": {
+    "kind": "prop as a joke",
+    "what": "the builder holds up two thermometers that read exactly the same"
+   }
+  },
+  {
+   "t0": 58.94,
+   "t1": 62.36,
+   "kind": "payoff",
+   "text": "At three a.m., half a ton of ice lands on his brand-new pickup.",
+   "say": {
+    "who": "ice",
+    "verb": "lands on",
+    "object": "pickup"
+   },
+   "exaggeration": {
+    "kind": "spectacle",
+    "what": "half a ton of ice crushes the brand-new pickup flat; the dealer bow pops off"
+   }
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "t0": 0.0,
+   "t1": 1.0,
+   "place": "street",
+   "size": "MS",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "fan",
+    "vent",
+    "house",
+    "cold air"
+   ],
+   "face": true,
+   "in": {
+    "type": "open"
+   },
+   "action": [
+    "0.0 already blasting: the hero stands on a ladder at his gable vent holding the big GALE FORCE 3000 fan up to it; a white plume of frost roars into the vent, frost crystals spread over the siding",
+    "0.6 the ladder shudders in the blast, his pompom streams sideways"
+   ],
+   "others": "next door the neighbor's windows glow orange and his chimney puffs warm smoke; first flakes drift; the power line sways",
+   "text": [
+    "GALE FORCE 3000 on the fan",
+    "FROSTBITE LANE on the street sign"
+   ],
+   "cam": "low, already moving: rising past the ladder toward the fan (moving at frame 1)",
+   "angle": [
+    "low"
+   ]
+  },
+  {
+   "id": "S2",
+   "t0": 1.0,
+   "t1": 2.05,
+   "place": "street",
+   "size": "EWS",
+   "kind": "cutaway",
+   "subject": null,
+   "cast": [],
+   "objects": [
+    "storm",
+    "house"
+   ],
+   "face": false,
+   "in": {
+    "type": "whip"
+   },
+   "action": [
+    "1.0 whip up and over the roofs: a black wall of blizzard rolls over the hills toward the street, lightning flickering inside it",
+    "1.7 the whip settles as the cloud swallows the water tower"
+   ],
+   "others": "the two houses small below, the neighbor's warm windows; a flag on the water tower snaps in the wind; snow streaks past",
+   "text": [],
+   "cam": "whip up from the fan to the storm front (12 f, motion blur), settling into a slow drift",
+   "angle": [
+    "low"
+   ],
+   "fast": [
+    "storm"
+   ]
+  },
+  {
+   "id": "S3",
+   "t0": 2.05,
+   "t1": 2.93,
+   "place": "street",
+   "size": "WS",
+   "kind": "insert",
+   "subject": null,
+   "cast": [],
+   "objects": [
+    "cold air",
+    "vent",
+    "fan"
+   ],
+   "face": false,
+   "in": {
+    "type": "whip"
+   },
+   "action": [
+    "2.05 the camera dives down onto the GALE FORCE fan as it blasts the frost plume into the vent slats"
+   ],
+   "others": "the plume roars; flakes swirl past",
+   "text": [],
+   "cam": "whip down off the storm and push in on the fan, stopping in front of it",
+   "chain": "hook",
+   "fast": [
+    "cold air"
+   ]
+  },
+  {
+   "id": "S35",
+   "t0": 2.93,
+   "t1": 3.68,
+   "place": "hero_attic",
+   "size": "WS",
+   "kind": "insert",
+   "subject": null,
+   "cast": [],
+   "objects": [
+    "cold air",
+    "attic",
+    "frost"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "2.93 inside: the plume pours through the slats and rolls down the dark attic",
+    "3.4 frost races across the rafters; the plume spreads over the floor like fog"
+   ],
+   "others": "the bare bulb by the hatch swings in the draft; cobwebs stiffen",
+   "text": [],
+   "cam": "glide down the attic with the plume, slowing",
+   "chain": "hook"
+  },
+  {
+   "id": "S4",
+   "t0": 3.68,
+   "t1": 5.85,
+   "place": "street",
+   "size": "MS",
+   "kind": "story",
+   "subject": "neighbor",
+   "cast": [
+    "neighbor",
+    "hero"
+   ],
+   "objects": [
+    "pickup",
+    "gutter",
+    "house"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "3.68 dusk outside again, high by the ladder: the camera looks down at the driveway next door",
+    "4.2 the neighbor rolls a brand-new red BIGHORN pickup with a giant dealer bow under his gutter, grinning at the wheel",
+    "5.3 he stops dead under the gutter, the truck rocks on its springs"
+   ],
+   "others": "the hero still up the ladder with his fan in the background; flakes drift; the neighbor's chimney smoke curls; the street lamp flickers on",
+   "text": [
+    "BIGHORN on the tailgate",
+    "NEW on the windshield"
+   ],
+   "cam": "high by the hero's ladder, panning down with the pickup as it rolls up the driveway",
+   "fast": [
+    "pickup"
+   ]
+  },
+  {
+   "id": "S5",
+   "t0": 5.85,
+   "t1": 7.12,
+   "place": "neighbor_kitchen",
+   "size": "MCU",
+   "kind": "story",
+   "subject": "neighbor",
+   "cast": [
+    "neighbor"
+   ],
+   "objects": [
+    "thermostat",
+    "ceiling light",
+    "radiator"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "5.85 inside his warm kitchen by the window",
+    "6.15 he grabs the round wall thermostat and spins it hard past 90",
+    "6.7 the radiator under the window glows orange and ripples"
+   ],
+   "others": "the ceiling light over the table sways; a pot of soup steams on the stove; the cat on the counter fans itself with its tail",
+   "text": [
+    "90\u00b0 on the thermostat dial"
+   ],
+   "cam": "inside by the window, a push in on the thermostat with his face beside it"
+  },
+  {
+   "id": "S6",
+   "t0": 7.12,
+   "t1": 9.18,
+   "place": "street",
+   "size": "MS",
+   "kind": "story",
+   "subject": "neighbor",
+   "cast": [
+    "neighbor",
+    "hero"
+   ],
+   "objects": [
+    "hero",
+    "fence",
+    "fan",
+    "coffee"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "7.12 over the low fence the neighbor in his Hawaiian shirt points his coffee mug up at the hero on the ladder",
+    "7.26 crash-in on 'Building': he throws his head back laughing, coffee sloshes",
+    "8.6 he slaps the fence post, still laughing"
+   ],
+   "others": "the hero keeps blowing his fan into the vent above, calm; flakes thicken; the neighbor's chimney puffs",
+   "text": [],
+   "cam": "over-the-fence two-shot, crash-in on 'Building' then a slow drift",
+   "angle": [
+    "ots"
+   ]
+  },
+  {
+   "id": "S7",
+   "t0": 9.18,
+   "t1": 10.45,
+   "place": "street",
+   "size": "MCU",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero",
+    "neighbor"
+   ],
+   "objects": [
+    "house",
+    "fan",
+    "ladder"
+   ],
+   "face": true,
+   "in": {
+    "type": "move"
+   },
+   "action": [
+    "9.18 the hero on the ladder turns calmly to the neighbor",
+    "9.4 one calm gloved finger points down at his house on 'downstairs'"
+   ],
+   "others": "his fan hums on the ladder top; flakes; the neighbor's laughing shoulders soft at frame edge",
+   "text": [],
+   "cam": "swing round the ladder to a low MCU of the hero",
+   "angle": [
+    "low"
+   ]
+  },
+  {
+   "id": "S8",
+   "t0": 10.45,
+   "t1": 11.52,
+   "place": "roof_section",
+   "size": "WS",
+   "kind": "cutaway",
+   "subject": null,
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "house",
+    "insulation",
+    "attic"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "10.45 the hero's house opens as a dollhouse slice: a warm orange living room with a fireplace below, a frosty blue attic above",
+    "11.0 orange heat waves rise and bump against the ceiling and stay downstairs"
+   ],
+   "others": "the fireplace flickers; a tiny hero in the armchair sips cocoa; snow falls past outside the slice",
+   "text": [],
+   "cam": "slow push in on the slice, matched to the house behind him"
+  },
+  {
+   "id": "S9",
+   "t0": 11.52,
+   "t1": 12.92,
+   "place": "hero_attic",
+   "size": "CU",
+   "kind": "insert",
+   "subject": null,
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "insulation",
+    "tag"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "11.52 a stack of pink PINK CLOUD rolls under the bulb with a delivery tag 30 ROLLS",
+    "12.2 his gloved hand grabs the top roll; it puffs up as it unrolls"
+   ],
+   "others": "the bulb sways; frost glitters on the rafters; a spider web trembles",
+   "text": [
+    "PINK CLOUD on every roll",
+    "30 ROLLS on the delivery tag"
+   ],
+   "cam": "slow slide along the stack"
+  },
+  {
+   "id": "S10",
+   "t0": 12.92,
+   "t1": 14.72,
+   "place": "hero_attic",
+   "size": "MS",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "insulation",
+    "joists",
+    "attic"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "12.92 the hero kneels on the joists and stuffs a pink roll down between them",
+    "13.7 the pink fluff swells up around his boots, under his feet",
+    "14.3 he pats it flat, breath fogging"
+   ],
+   "others": "the fan's draft ruffles the fluff; the bulb swings; frost creeps on the rafter above",
+   "text": [],
+   "cam": "low glide along the joists toward him",
+   "angle": [
+    "low"
+   ],
+   "time_jump": true
+  },
+  {
+   "id": "S11",
+   "t0": 14.72,
+   "t1": 16.32,
+   "place": "street",
+   "size": "MS",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "vent",
+    "roof",
+    "snow"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "14.72 night, snow beginning: the hero up a ladder at his side eave flips open the first soffit vent",
+    "15.2 down the eave every vent pops open one after another, pop pop pop"
+   ],
+   "others": "snow falls; the neighbor in his warm window shakes his head; smoke from the neighbor's chimney",
+   "text": [],
+   "cam": "low on the roof slope, panning down the line of popping vents",
+   "angle": [
+    "low"
+   ]
+  },
+  {
+   "id": "S12",
+   "t0": 16.32,
+   "t1": 17.95,
+   "place": "hero_attic",
+   "size": "MCU",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "fan",
+    "hatch",
+    "attic"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "16.32 the hatch in the attic floor: the GALE FORCE fan is shoved up into it",
+    "16.9 the hero's head pops up beside the fan; the blast streams his pompom straight up"
+   ],
+   "others": "the bulb swings in the wind; frost dust swirls; the pink fluff ripples",
+   "text": [
+    "GALE FORCE 3000 on the fan"
+   ],
+   "cam": "high, looking down at the hatch, slight push",
+   "angle": [
+    "high"
+   ]
+  },
+  {
+   "id": "S13",
+   "t0": 17.95,
+   "t1": 19.62,
+   "place": "hero_attic",
+   "size": "WS",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "attic",
+    "frost",
+    "thermometer"
+   ],
+   "face": true,
+   "in": {
+    "type": "move"
+   },
+   "action": [
+    "17.95 the whole attic frosts over, white crawling over every rafter",
+    "18.6 icicles grow on the vent slats",
+    "19.1 the hero, half up the hatch, gives a big thumbs-up, breath clouding"
+   ],
+   "others": "the fan blasts; the bulb swings; frost glitters falling",
+   "text": [
+    "-5\u00b0 on the attic thermometer"
+   ],
+   "cam": "pull back along the ridge to show the whole frozen attic"
+  },
+  {
+   "id": "S14",
+   "t0": 19.62,
+   "t1": 21.42,
+   "place": "hero_attic",
+   "size": "ECU",
+   "kind": "insert",
+   "subject": null,
+   "cast": [],
+   "objects": [
+    "spiders",
+    "scarves",
+    "web"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "19.62 a frozen web in the rafter corner: two spiders in tiny striped scarves",
+    "20.2 they shiver; one rubs two legs together, one tugs its scarf tighter"
+   ],
+   "others": "frost crystals on the web glint; a flake drifts; the web sways in the draft",
+   "text": [],
+   "cam": "push into the web corner",
+   "time_jump": true
+  },
+  {
+   "id": "S15",
+   "t0": 21.42,
+   "t1": 24.42,
+   "place": "street",
+   "size": "EWS",
+   "kind": "aerial",
+   "subject": null,
+   "cast": [
+    "kid"
+   ],
+   "objects": [
+    "snow stake",
+    "snow",
+    "roof"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 6
+   },
+   "action": [
+    "21.42 morning: the snow stake by the hero's mailbox reads 3 FT, snow up to the 3",
+    "22.4 the camera cranes up and over the street: three feet of snow on every roof, cars humped like loaves",
+    "23.8 the two houses side by side under thick white roofs"
+   ],
+   "others": "a kid sleds down a drift; chimney smoke rises; a plow truck crawls at the end of the street; sun glitter",
+   "text": [
+    "3 FT on the snow stake",
+    "FROSTBITE LANE"
+   ],
+   "cam": "crane up from the stake into an aerial drift over the roofs",
+   "time_jump": true,
+   "fast": [
+    "kid"
+   ]
+  },
+  {
+   "id": "S16",
+   "t0": 24.42,
+   "t1": 26.32,
+   "place": "street",
+   "size": "FS",
+   "kind": "reaction",
+   "subject": "kid",
+   "cast": [
+    "kid",
+    "granny",
+    "hero"
+   ],
+   "objects": [
+    "snowman",
+    "hero",
+    "shovel"
+   ],
+   "face": true,
+   "in": {
+    "type": "cut"
+   },
+   "action": [
+    "24.42 in the front yard the kids' snowman wears an orange beanie and holds a toy fan, a sign SNOWMAN stuck in it",
+    "24.9 the kid and granny point at the hero and laugh",
+    "25.6 the hero keeps shovelling his walk, unbothered"
+   ],
+   "others": "the kid's sled bumps; granny's shopping bag swings; snow falls off a branch",
+   "text": [
+    "SNOWMAN on the sign"
+   ],
+   "cam": "crane down from the aerial behind the snowman, then a slow push"
+  },
+  {
+   "id": "S17",
+   "t0": 26.32,
+   "t1": 28.66,
+   "place": "street",
+   "size": "FS",
+   "kind": "story",
+   "subject": "neighbor",
+   "cast": [
+    "neighbor"
+   ],
+   "objects": [
+    "roof",
+    "steam",
+    "clock",
+    "snow"
+   ],
+   "face": true,
+   "in": {
+    "type": "whip"
+   },
+   "action": [
+    "26.32 whip across to the neighbor's house: his roof steams like a kettle",
+    "27.4 the whole sheet of snow slides off and thumps onto the lawn",
+    "27.9 bare wet shingles; the neighbor steps out in shorts and flip-flops and stretches with his coffee"
+   ],
+   "others": "steam curls off the shingles; meltwater runs down the gutter; the porch clock ticks",
+   "text": [
+    "10:00 on the porch clock"
+   ],
+   "cam": "whip from the hero to the neighbor's roof (12 f), settling into a tilt down to the porch"
+  },
+  {
+   "id": "S18",
+   "t0": 28.66,
+   "t1": 31.0,
+   "place": "street",
+   "size": "MS",
+   "kind": "story",
+   "subject": "neighbor",
+   "cast": [
+    "neighbor",
+    "hero"
+   ],
+   "objects": [
+    "hero",
+    "lawn chair",
+    "coffee",
+    "snow"
+   ],
+   "face": true,
+   "in": {
+    "type": "cut"
+   },
+   "action": [
+    "28.66 the neighbor drops into a lawn chair on his bare driveway, sunglasses on",
+    "28.8 crash-in: he points his mug over the fence at the hero",
+    "29.9 he sips, smug"
+   ],
+   "others": "behind the fence the hero shovels a wall of snow taller than himself; steam curls off the driveway; the pickup's bow flutters",
+   "text": [],
+   "cam": "crash-in on 'Mine', then a slow drift",
+   "angle": [
+    "low"
+   ],
+   "punch": true
+  },
+  {
+   "id": "S19",
+   "t0": 31.0,
+   "t1": 34.02,
+   "place": "neighbor_attic",
+   "size": "MS",
+   "kind": "story",
+   "subject": "neighbor",
+   "cast": [
+    "neighbor"
+   ],
+   "objects": [
+    "tomatoes",
+    "watering can",
+    "thermometer"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "31.0 the neighbor's attic glows orange; he wears a straw hat and waters a row of tomato plants with a watering can",
+    "32.0 sweat flies off him; a tomato swells red and ripe",
+    "33.3 he wipes his brow, proud"
+   ],
+   "others": "heat shimmer; steam leaks up through the roof boards; a desk fan turns lazily",
+   "text": [
+    "95\u00b0 on the thermometer"
+   ],
+   "cam": "slow glide along the tomato row to him"
+  },
+  {
+   "id": "S20",
+   "t0": 34.02,
+   "t1": 35.5,
+   "place": "street",
+   "size": "CU",
+   "kind": "insert",
+   "subject": null,
+   "cast": [],
+   "objects": [
+    "icicles",
+    "gutter",
+    "pickup"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "34.02 noon: low under the neighbor's gutter, a row of icicles",
+    "34.6 they grow longer and longer, dripping, down past the pickup's mirror"
+   ],
+   "others": "drips fall; the sun glints; the pickup's bow flutters below",
+   "text": [],
+   "cam": "low tilt down along the growing icicles",
+   "angle": [
+    "low"
+   ]
+  },
+  {
+   "id": "S21",
+   "t0": 35.5,
+   "t1": 37.3,
+   "place": "street",
+   "size": "FS",
+   "kind": "story",
+   "subject": "neighbor",
+   "cast": [
+    "neighbor",
+    "kid"
+   ],
+   "objects": [
+    "icicles",
+    "snowball",
+    "pickup"
+   ],
+   "face": true,
+   "in": {
+    "type": "whip"
+   },
+   "action": [
+    "35.5 the neighbor snaps off an icicle as long as a baseball bat",
+    "36.2 the kid pitches a snowball",
+    "36.8 he swings: CRACK, the snowball bursts"
+   ],
+   "others": "the kid jumps and cheers; granny claps; drips fall from the gutter",
+   "text": [],
+   "cam": "pan with the icicle into a side-on two-shot, snap zoom on the hit",
+   "fast": [
+    "snowball",
+    "icicles"
+   ]
+  },
+  {
+   "id": "S22",
+   "t0": 37.3,
+   "t1": 39.85,
+   "place": "street",
+   "size": "FS",
+   "kind": "story",
+   "subject": "mailman",
+   "cast": [
+    "mailman",
+    "kid",
+    "granny"
+   ],
+   "objects": [
+    "icicles",
+    "mail bag",
+    "door"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "37.3 two o'clock: a curtain of icicles hangs to the ground at the neighbor's door",
+    "38.2 the mailman bends over backwards and limbos under them, letters in his teeth",
+    "39.3 he clears them and pops up"
+   ],
+   "others": "the kid and granny clap a rhythm; drips fall; the mailbag swings",
+   "text": [],
+   "cam": "low side-on, sliding with the mailman",
+   "angle": [
+    "low"
+   ],
+   "time_jump": true
+  },
+  {
+   "id": "S23",
+   "t0": 39.85,
+   "t1": 41.47,
+   "place": "neighbor_kitchen",
+   "size": "MS",
+   "kind": "story",
+   "subject": "neighbor",
+   "cast": [
+    "neighbor"
+   ],
+   "objects": [
+    "soup",
+    "ceiling light",
+    "table"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "39.85 dinner: the neighbor at his table in his Hawaiian shirt, spoon over a bowl of soup",
+    "40.8 a bead of water swells on the ceiling light above him"
+   ],
+   "others": "the soup steams; the window behind is dark blue with snow; the light sways a little",
+   "text": [],
+   "cam": "tilt from the ceiling light down to him"
+  },
+  {
+   "id": "S24",
+   "t0": 41.47,
+   "t1": 42.92,
+   "place": "neighbor_kitchen",
+   "size": "CU",
+   "kind": "reaction",
+   "subject": "neighbor",
+   "cast": [
+    "neighbor"
+   ],
+   "objects": [
+    "soup",
+    "ceiling light",
+    "drop"
+   ],
+   "face": true,
+   "in": {
+    "type": "cut"
+   },
+   "action": [
+    "41.3 close: drips fall from the light into the soup, plink, plink",
+    "42.5 a fat drop plops in and splashes soup into his face; his eyes go wide"
+   ],
+   "others": "the light sways; steam from the bowl; the spoon trembles",
+   "text": [],
+   "cam": "snap zoom on the splash",
+   "punch": true
+  },
+  {
+   "id": "S25",
+   "t0": 42.92,
+   "t1": 46.05,
+   "place": "roof_section",
+   "size": "WS",
+   "kind": "cutaway",
+   "subject": "neighbor",
+   "cast": [],
+   "objects": [
+    "attic",
+    "snow",
+    "roof",
+    "tomatoes"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "42.92 the neighbor's house opens as a dollhouse slice, the camera on its kitchen",
+    "43.0 the brass key on its red string turns in the slice's lock and the roof section swings open",
+    "43.6 the warm attic glows orange; heat waves rise into the roof",
+    "44.3 the snow on top melts from underneath, sagging, water beading at its base"
+   ],
+   "others": "the neighbor eats soup in the kitchen slice below; the tomato plants sway in the hot air; snow falls outside the slice",
+   "text": [],
+   "cam": "the slice's kitchen first, then a rise up the cut face to the attic and the roof"
+  },
+  {
+   "id": "S26",
+   "t0": 46.05,
+   "t1": 49.32,
+   "place": "roof_section",
+   "size": "CU",
+   "kind": "cutaway",
+   "subject": null,
+   "cast": [],
+   "objects": [
+    "water",
+    "ice dam",
+    "roof"
+   ],
+   "face": false,
+   "in": {
+    "type": "ride"
+   },
+   "action": [
+    "46.05 one drop of meltwater runs down the warm roof under the snow",
+    "47.1 it reaches the cold overhang past the wall and slows",
+    "47.9 it freezes; the ice wall at the edge grows taller"
+   ],
+   "others": "more drops follow; frost creeps on the overhang; icicles lengthen below",
+   "text": [
+    "40\u00b0 on the roof thermometer",
+    "10\u00b0 on the eave thermometer"
+   ],
+   "cam": "ride with the drop down the slope to the edge",
+   "fast": [
+    "water"
+   ]
+  },
+  {
+   "id": "S27",
+   "t0": 49.32,
+   "t1": 51.92,
+   "place": "roof_section",
+   "size": "MS",
+   "kind": "cutaway",
+   "subject": "neighbor",
+   "cast": [
+    "neighbor"
+   ],
+   "objects": [
+    "water",
+    "shingles",
+    "ceiling light",
+    "soup"
+   ],
+   "face": true,
+   "in": {
+    "type": "ride"
+   },
+   "action": [
+    "49.32 behind the ice dam a pond of water rises",
+    "50.4 it sneaks under the shingles and through the roof boards",
+    "51.3 it runs down into the ceiling light and drips into the soup below; the neighbor looks up"
+   ],
+   "others": "the pond ripples; drops gather on the rafters; the neighbor's spoon stops",
+   "text": [],
+   "cam": "ride under the shingles and down into the kitchen ceiling",
+   "fast": [
+    "water"
+   ]
+  },
+  {
+   "id": "S28",
+   "t0": 51.92,
+   "t1": 53.72,
+   "place": "street",
+   "size": "MS",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "pickup",
+    "hood",
+    "snow"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "51.92 sunset: the hero walks up to the parked pickup; its hood is bare and steaming",
+    "52.8 he lays his glove on the hood; it hisses"
+   ],
+   "others": "the neighbor watches from his porch, puzzled; steam rises off the hood; the dealer bow flutters",
+   "text": [],
+   "cam": "track with the hero to the hood"
+  },
+  {
+   "id": "S29",
+   "t0": 53.72,
+   "t1": 55.02,
+   "place": "street",
+   "size": "MCU",
+   "kind": "story",
+   "subject": "hero",
+   "cast": [
+    "hero"
+   ],
+   "objects": [
+    "pickup",
+    "roof",
+    "snow"
+   ],
+   "face": true,
+   "in": {
+    "type": "move"
+   },
+   "action": [
+    "53.72 the hero lifts his hand to the cab roof, still wearing a thick hat of snow",
+    "54.3 he pats it; the snow puffs"
+   ],
+   "others": "steam from the hood; flakes",
+   "text": [],
+   "cam": "tilt up and arc to the cab roof"
+  },
+  {
+   "id": "S30",
+   "t0": 55.02,
+   "t1": 57.0,
+   "place": "hero_eave",
+   "size": "MS",
+   "kind": "story",
+   "subject": "builder",
+   "cast": [
+    "builder"
+   ],
+   "objects": [
+    "thermometers",
+    "roof",
+    "ladder"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "55.02 whip to the hero's house: a builder in a yellow hard hat up a ladder at the snowy edge of the hero's roof",
+    "55.6 he holds up two thermometers side by side: ROOF 10\u00b0 and AIR 10\u00b0",
+    "56.4 the hero below nods"
+   ],
+   "others": "the hero's roof edge has clean snow and no icicles; a few birds cross the sunset sky; flakes",
+   "text": [
+    "ROOF 10\u00b0",
+    "AIR 10\u00b0"
+   ],
+   "cam": "dissolve to the ladder at his side eave, settling on the thermometers"
+  },
+  {
+   "id": "S31",
+   "t0": 57.0,
+   "t1": 58.82,
+   "place": "street",
+   "size": "WS",
+   "kind": "story",
+   "subject": null,
+   "cast": [
+    "builder"
+   ],
+   "objects": [
+    "house",
+    "icicles",
+    "ice dam",
+    "pickup"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "57.0 pull back: the two houses side by side at dusk",
+    "57.6 the hero's roof under even snow, no icicles; the neighbor's bare steaming roof edged with a huge ice dam and icicles, a slab of ice bulging over his gutter above the pickup",
+    "58.4 the streetlights flick on"
+   ],
+   "others": "steam rises off the neighbor's roof; the builder climbs down; drips fall from the icicles",
+   "text": [],
+   "cam": "dusk: wide on the gap between the two houses, a slow pull back",
+   "time_jump": true
+  },
+  {
+   "id": "S32",
+   "t0": 58.82,
+   "t1": 60.0,
+   "place": "neighbor_kitchen",
+   "size": "MS",
+   "kind": "story",
+   "subject": "neighbor",
+   "cast": [
+    "neighbor"
+   ],
+   "objects": [
+    "clock",
+    "soup",
+    "ceiling light"
+   ],
+   "face": true,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "58.82 3 a.m.: the wall clock reads 3:00; the neighbor is asleep at his table beside his soup, snoring",
+    "59.6 a drip lands in the bowl; he doesn't wake"
+   ],
+   "others": "the clock's pendulum swings; the light drips; snow falls past the dark window",
+   "text": [
+    "3:00 on the wall clock"
+   ],
+   "cam": "slow drift past the clock to him"
+  },
+  {
+   "id": "S33",
+   "t0": 60.0,
+   "t1": 61.52,
+   "place": "street",
+   "size": "FS",
+   "kind": "payoff",
+   "subject": null,
+   "cast": [],
+   "objects": [
+    "ice",
+    "gutter",
+    "pickup"
+   ],
+   "face": false,
+   "in": {
+    "type": "dissolve",
+    "frames": 5
+   },
+   "action": [
+    "60.0 under the orange streetlight the gutter groans and bends",
+    "60.5 the slab of ice tears loose",
+    "60.96 it slams onto the pickup's cab; the truck bounces"
+   ],
+   "others": "the streetlight buzzes; snow falls; the dealer bow flutters; icicles shiver",
+   "text": [],
+   "cam": "low, slow push toward the gutter, a snap zoom on the hit",
+   "angle": [
+    "low"
+   ],
+   "fast": [
+    "ice"
+   ]
+  },
+  {
+   "id": "S34",
+   "t0": 61.52,
+   "t1": 62.66,
+   "place": "street",
+   "size": "WS",
+   "kind": "payoff",
+   "subject": null,
+   "cast": [],
+   "objects": [
+    "ice",
+    "pickup",
+    "ice dam",
+    "gutter"
+   ],
+   "face": false,
+   "in": {
+    "type": "cut"
+   },
+   "action": [
+    "61.52 the rest of the ice dam and the gutter tilt off the roof edge",
+    "62.12 on 'pickup' they crash down: the cab is crushed flat, windows burst, ice chunks fly, the alarm lights flash, the dealer bow pops off"
+   ],
+   "others": "the hero's porch light clicks on next door; snow falls; ice shards skitter across the street",
+   "text": [],
+   "cam": "low wide, crash-in on the hit",
+   "angle": [
+    "low"
+   ],
+   "punch": true,
+   "fast": [
+    "ice",
+    "gutter"
+   ]
+  }
+ ],
+ "ending": {
+  "event": "half a ton of ice and the gutter crash onto the brand-new pickup and crush its cab flat, the dealer bow popping off",
+  "t": 62.15,
+  "objects": [
+   "ice",
+   "pickup"
+  ]
+ },
+ "impacts": [
+  {
+   "f": 824,
+   "tier": 1,
+   "at": "snow",
+   "what": "the snow sheet thumps onto the lawn"
+  },
+  {
+   "f": 1104,
+   "tier": 1,
+   "at": "snowball",
+   "what": "the icicle bat hits the snowball"
+  },
+  {
+   "f": 1276,
+   "tier": 1,
+   "at": "soup",
+   "squash": "neighbor",
+   "what": "the drop plops into the soup and splashes his face"
+  },
+  {
+   "f": 1829,
+   "tier": 2,
+   "at": "pickup",
+   "what": "the slab slams onto the cab"
+  },
+  {
+   "f": 1864,
+   "tier": 3,
+   "at": "pickup",
+   "what": "the ice dam and gutter crush the pickup"
+  }
+ ],
+ "reacts": [
+  {
+   "f": 220,
+   "who": "neighbor",
+   "what": "throws his head back laughing"
+  },
+  {
+   "f": 282,
+   "who": "hero",
+   "what": "calm turn and point"
+  },
+  {
+   "f": 737,
+   "who": "kid",
+   "what": "bursts out laughing on his sled, pointing"
+  },
+  {
+   "f": 806,
+   "who": "neighbor",
+   "what": "stretch on the porch"
+  },
+  {
+   "f": 865,
+   "who": "neighbor",
+   "what": "points the mug at the hero"
+  },
+  {
+   "f": 1105,
+   "who": "kid",
+   "what": "jumps and cheers at the crack"
+  },
+  {
+   "f": 1278,
+   "who": "neighbor",
+   "what": "eyes go wide at the splash"
+  },
+  {
+   "f": 1611,
+   "who": "neighbor",
+   "what": "puzzled head tilt"
+  },
+  {
+   "f": 1664,
+   "who": "builder",
+   "what": "snaps the thermometers up"
+  }
+ ],
+ "symbols": [
+  {
+   "f": 222,
+   "who": "neighbor",
+   "kind": "laugh"
+  },
+  {
+   "f": 748,
+   "who": "kid",
+   "kind": "laugh"
+  },
+  {
+   "f": 960,
+   "who": "neighbor",
+   "kind": "sweat"
+  },
+  {
+   "f": 1279,
+   "who": "neighbor",
+   "kind": "exclaim"
+  },
+  {
+   "f": 1612,
+   "who": "neighbor",
+   "kind": "question"
+  },
+  {
+   "f": 1773,
+   "who": "neighbor",
+   "kind": "zzz"
+  }
+ ],
+ "pops": [],
+ "punches": [
+  {
+   "f": 30,
+   "kind": "whip",
+   "frames": 14,
+   "lands": "the storm, then the frost plume on 'freezing air'"
+  },
+  {
+   "f": 62,
+   "kind": "whip",
+   "frames": 14,
+   "lands": "back down onto the fan blasting the plume on 'air'"
+  },
+  {
+   "f": 217,
+   "kind": "crash",
+   "frames": 6,
+   "lands": "the neighbor's laugh"
+  },
+  {
+   "f": 275,
+   "kind": "snapzoom",
+   "frames": 8,
+   "lands": "the hero up the ladder on 'Heat stays downstairs'"
+  },
+  {
+   "f": 682,
+   "kind": "whip",
+   "frames": 13,
+   "lands": "every snowed-in roof on 'covers every roof'"
+  },
+  {
+   "f": 733,
+   "kind": "crash",
+   "frames": 6,
+   "lands": "the cut to the kid and granny laughing (the kid's laugh)"
+  },
+  {
+   "f": 790,
+   "kind": "whip",
+   "frames": 22,
+   "lands": "the neighbor's steaming roof and his stretch"
+  },
+  {
+   "f": 860,
+   "kind": "crash",
+   "frames": 8,
+   "lands": "'Mine'"
+  },
+  {
+   "f": 1065,
+   "kind": "whip",
+   "frames": 28,
+   "lands": "back off the icicles to the street as he snaps one off, landing on the bat hit"
+  },
+  {
+   "f": 1099,
+   "kind": "snapzoom",
+   "frames": 6,
+   "lands": "the bat hit"
+  },
+  {
+   "f": 1272,
+   "kind": "snapzoom",
+   "frames": 6,
+   "lands": "the soup splash"
+  },
+  {
+   "f": 1505,
+   "kind": "whip",
+   "frames": 14,
+   "lands": "the whole slice as the leak runs under the shingles, on 'shingles'"
+  },
+  {
+   "f": 1824,
+   "kind": "snapzoom",
+   "frames": 6,
+   "lands": "the slab hits the cab"
+  },
+  {
+   "f": 1849,
+   "kind": "whip",
+   "frames": 12,
+   "lands": "a tilt down with the falling ice onto the pickup, landing on the final hit"
+  },
+  {
+   "f": 1862,
+   "kind": "crash",
+   "frames": 6,
+   "lands": "the payoff crash"
+  }
+ ],
+ "payoff": {
+  "tag": "pickup",
+  "f": 1864
+ },
+ "saysee": [
+  {
+   "f0": 35,
+   "f1": 46,
+   "tag": "storm"
+  },
+  {
+   "f0": 71,
+   "f1": 83,
+   "tag": "cold air"
+  },
+  {
+   "f0": 145,
+   "f1": 153,
+   "tag": "pickup"
+  },
+  {
+   "f0": 185,
+   "f1": 196,
+   "tag": "thermostat"
+  },
+  {
+   "f0": 229,
+   "f1": 249,
+   "tag": "neighbor"
+  },
+  {
+   "f0": 281,
+   "f1": 295,
+   "tag": "hero"
+  },
+  {
+   "f0": 397,
+   "f1": 413,
+   "tag": "insulation"
+  },
+  {
+   "f0": 478,
+   "f1": 487,
+   "tag": "vent"
+  },
+  {
+   "f0": 507,
+   "f1": 518,
+   "tag": "fan"
+  },
+  {
+   "f0": 593,
+   "f1": 606,
+   "tag": "spiders"
+  },
+  {
+   "f0": 670,
+   "f1": 683,
+   "tag": "snow stake"
+  },
+  {
+   "f0": 707,
+   "f1": 721,
+   "tag": "roof"
+  },
+  {
+   "f0": 773,
+   "f1": 786,
+   "tag": "snowman"
+  },
+  {
+   "f0": 835,
+   "f1": 854,
+   "tag": "roof"
+  },
+  {
+   "f0": 864,
+   "f1": 892,
+   "tag": "neighbor"
+  },
+  {
+   "f0": 989,
+   "f1": 1001,
+   "tag": "tomatoes"
+  },
+  {
+   "f0": 1048,
+   "f1": 1063,
+   "tag": "icicles"
+  },
+  {
+   "f0": 1169,
+   "f1": 1178,
+   "tag": "icicles"
+  },
+  {
+   "f0": 1276,
+   "f1": 1287,
+   "tag": "soup"
+  },
+  {
+   "f0": 1346,
+   "f1": 1355,
+   "tag": "snow"
+  },
+  {
+   "f0": 1467,
+   "f1": 1479,
+   "tag": "ice dam"
+  },
+  {
+   "f0": 1528,
+   "f1": 1543,
+   "tag": "shingles"
+  },
+  {
+   "f0": 1610,
+   "f1": 1616,
+   "tag": "hood"
+  },
+  {
+   "f0": 1684,
+   "f1": 1692,
+   "tag": "thermometers"
+  },
+  {
+   "f0": 1864,
+   "f1": 1874,
+   "tag": "pickup"
+  }
+ ],
+ "v37": {
+  "ride": [
+   {
+    "who": "neighbor",
+    "a": 100,
+    "b": 172
+   },
+   {
+    "who": "kid",
+    "a": 643,
+    "b": 735
+   }
+  ],
+  "tremble": []
+ },
+ "plants": [
+  {
+   "plant": "S1/S4: the neighbor's warm orange windows and the new pickup parked under his gutter",
+   "pays": "S31-S34: the ice slab over that gutter crushes that pickup"
+  },
+  {
+   "plant": "S5: the ceiling light over the neighbor's table",
+   "pays": "S23-S24 and S27: the leak drips through it into his soup"
+  },
+  {
+   "plant": "S8: the hero's house as a dollhouse slice (heat stays downstairs)",
+   "pays": "S25-S27: the neighbor's house in the same slice shows why his roof leaks"
+  },
+  {
+   "plant": "S16: the kids call him the Snowman (snowman with a fan)",
+   "pays": "S31: his snowy roof is the only one without icicles"
+  }
+ ],
+ "names": {
+  "fan": "GALE FORCE 3000",
+  "insulation": "PINK CLOUD",
+  "pickup": "BIGHORN",
+  "street": "FROSTBITE LANE"
+ }
+}

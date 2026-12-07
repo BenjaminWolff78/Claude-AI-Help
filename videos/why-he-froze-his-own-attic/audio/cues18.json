@@ -1,0 +1,425 @@
+[
+{
+"t": 0.0,
+"sfx": "amb_town_wind",
+"amb": true,
+"dur": 2.35,
+"gain_db": 0
+},
+{
+"t": 0.0,
+"sfx": "fan_roar",
+"pan": 0.25,
+"gain_db": -1
+},
+{
+"t": 1.0,
+"sfx": "whoosh_soft",
+"pan": -0.2,
+"gain_db": -4
+},
+{
+"t": 1.1,
+"sfx": "storm_swell",
+"pan": -0.3,
+"gain_db": 0
+},
+{
+"t": 2.05,
+"sfx": "amb_attic",
+"amb": true,
+"dur": 1.93,
+"gain_db": 0
+},
+{
+"t": 2.05,
+"sfx": "whoosh_soft",
+"pan": 0.1,
+"gain_db": -3
+},
+{
+"t": 3.68,
+"sfx": "amb_town_wind",
+"amb": true,
+"dur": 2.47,
+"gain_db": 0
+},
+{
+"t": 4.1,
+"sfx": "engine",
+"pan": -0.25,
+"gain_db": -3
+},
+{
+"t": 5.3,
+"sfx": "slam",
+"pan": -0.2,
+"gain_db": -4
+},
+{
+"t": 5.85,
+"sfx": "amb_kitchen_night",
+"amb": true,
+"dur": 1.57,
+"gain_db": 0
+},
+{
+"t": 6.16,
+"sfx": "ratchet",
+"pan": 0.2,
+"gain_db": -2
+},
+{
+"t": 7.12,
+"sfx": "amb_town_wind",
+"amb": true,
+"dur": 3.63,
+"gain_db": 0
+},
+{
+"t": 7.3,
+"sfx": "laugh_small",
+"pan": -0.25,
+"gain_db": -2
+},
+{
+"t": 10.45,
+"sfx": "amb_attic",
+"amb": true,
+"dur": 4.57,
+"gain_db": 0
+},
+{
+"t": 10.45,
+"sfx": "whoosh_soft",
+"pan": 0.0,
+"gain_db": -4
+},
+{
+"t": 11.6,
+"sfx": "bags_thud",
+"pan": 0.15,
+"gain_db": -2
+},
+{
+"t": 13.3,
+"sfx": "brush",
+"pan": -0.1,
+"gain_db": -4
+},
+{
+"t": 13.9,
+"sfx": "brush",
+"pan": 0.1,
+"gain_db": -5
+},
+{
+"t": 14.72,
+"sfx": "amb_night_out",
+"amb": true,
+"dur": 1.9,
+"gain_db": 0
+},
+{
+"t": 15.2,
+"sfx": "clank",
+"pan": 0.25,
+"gain_db": -3
+},
+{
+"t": 16.32,
+"sfx": "amb_attic",
+"amb": true,
+"dur": 5.4,
+"gain_db": 0
+},
+{
+"t": 16.55,
+"sfx": "crate_thunk",
+"pan": -0.1,
+"gain_db": -3
+},
+{
+"t": 16.9,
+"sfx": "fan_roar",
+"pan": -0.1,
+"gain_db": -3
+},
+{
+"t": 18.05,
+"sfx": "ice_creak",
+"pan": 0.2,
+"gain_db": -2
+},
+{
+"t": 18.3,
+"sfx": "shimmer",
+"pan": -0.2,
+"gain_db": -5
+},
+{
+"t": 19.8,
+"sfx": "plink",
+"pan": 0.3,
+"gain_db": -6
+},
+{
+"t": 21.42,
+"sfx": "amb_morning",
+"amb": true,
+"dur": 9.88,
+"gain_db": 0
+},
+{
+"t": 21.6,
+"sfx": "snow_poof",
+"pan": 0.0,
+"gain_db": -2
+},
+{
+"t": 24.57,
+"sfx": "crowd_laugh",
+"pan": 0.2,
+"gain_db": -3
+},
+{
+"t": 26.32,
+"sfx": "whoosh_soft",
+"pan": -0.2,
+"gain_db": -3
+},
+{
+"t": 26.6,
+"sfx": "steam",
+"pan": -0.2,
+"gain_db": -2
+},
+{
+"t": 27.47,
+"sfx": "snow_poof",
+"pan": 0.1,
+"gain_db": 0
+},
+{
+"t": 28.7,
+"sfx": "gate_squeak",
+"pan": 0.15,
+"gain_db": -3
+},
+{
+"t": 31.0,
+"sfx": "amb_hot",
+"amb": true,
+"dur": 3.32,
+"gain_db": 0
+},
+{
+"t": 31.5,
+"sfx": "pour",
+"pan": 0.2,
+"gain_db": -4
+},
+{
+"t": 34.02,
+"sfx": "amb_thaw",
+"amb": true,
+"dur": 6.13,
+"gain_db": 0
+},
+{
+"t": 34.15,
+"sfx": "ice_creak",
+"pan": -0.2,
+"gain_db": -3
+},
+{
+"t": 35.85,
+"sfx": "wood_crack",
+"pan": 0.15,
+"gain_db": -2
+},
+{
+"t": 36.8,
+"sfx": "thud",
+"pan": 0.1,
+"gain_db": 0
+},
+{
+"t": 36.82,
+"sfx": "snow_poof",
+"pan": 0.1,
+"gain_db": -1
+},
+{
+"t": 38.4,
+"sfx": "whoosh_soft",
+"pan": -0.15,
+"gain_db": -4
+},
+{
+"t": 39.85,
+"sfx": "amb_kitchen_night",
+"amb": true,
+"dur": 3.37,
+"gain_db": 0
+},
+{
+"t": 40.2,
+"sfx": "glass_tap",
+"pan": 0.1,
+"gain_db": -6
+},
+{
+"t": 41.6,
+"sfx": "plink",
+"pan": 0.0,
+"gain_db": -3
+},
+{
+"t": 42.05,
+"sfx": "plink",
+"pan": 0.05,
+"gain_db": -3
+},
+{
+"t": 42.53,
+"sfx": "splash",
+"pan": 0.0,
+"gain_db": 0
+},
+{
+"t": 42.92,
+"sfx": "amb_thaw",
+"amb": true,
+"dur": 9.3,
+"gain_db": 0
+},
+{
+"t": 43.0,
+"sfx": "key_click",
+"pan": 0.1,
+"gain_db": -4
+},
+{
+"t": 43.02,
+"sfx": "stinger",
+"gain_db": 0
+},
+{
+"t": 46.3,
+"sfx": "taps",
+"pan": 0.1,
+"gain_db": -5
+},
+{
+"t": 47.98,
+"sfx": "ice_creak",
+"pan": 0.2,
+"gain_db": -2
+},
+{
+"t": 49.6,
+"sfx": "pour",
+"pan": 0.0,
+"gain_db": -6
+},
+{
+"t": 50.7,
+"sfx": "plink",
+"pan": -0.1,
+"gain_db": -4
+},
+{
+"t": 51.92,
+"sfx": "amb_town_wind",
+"amb": true,
+"dur": 7.2,
+"gain_db": 0
+},
+{
+"t": 52.1,
+"sfx": "snow_step",
+"pan": 0.15,
+"gain_db": -4
+},
+{
+"t": 52.5,
+"sfx": "snow_step",
+"pan": 0.1,
+"gain_db": -4
+},
+{
+"t": 52.9,
+"sfx": "steam",
+"pan": -0.1,
+"gain_db": -4
+},
+{
+"t": 54.1,
+"sfx": "snow_poof",
+"pan": 0.1,
+"gain_db": -4
+},
+{
+"t": 55.02,
+"sfx": "whoosh_soft",
+"pan": -0.2,
+"gain_db": -4
+},
+{
+"t": 55.6,
+"sfx": "hammer",
+"pan": 0.2,
+"gain_db": -4
+},
+{
+"t": 56.1,
+"sfx": "hammer",
+"pan": 0.2,
+"gain_db": -5
+},
+{
+"t": 58.82,
+"sfx": "amb_kitchen_night",
+"amb": true,
+"dur": 1.48,
+"gain_db": 0
+},
+{
+"t": 58.88,
+"sfx": "ticks",
+"pan": -0.1,
+"gain_db": -2
+},
+{
+"t": 60.0,
+"sfx": "amb_night_out",
+"amb": true,
+"dur": 2.67,
+"gain_db": 0
+},
+{
+"t": 60.15,
+"sfx": "ice_creak",
+"pan": 0.1,
+"gain_db": 0
+},
+{
+"t": 60.4,
+"sfx": "wood_crack",
+"pan": 0.1,
+"gain_db": -1
+},
+{
+"t": 60.97,
+"sfx": "slab_slam",
+"pan": 0.05,
+"gain_db": 2
+},
+{
+"t": 62.12,
+"sfx": "final_hit18",
+"pan": 0.0,
+"gain_db": 8
+}
+]

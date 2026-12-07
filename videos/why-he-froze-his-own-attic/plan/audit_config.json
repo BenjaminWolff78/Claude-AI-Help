@@ -1,0 +1,103 @@
+{
+ "fps": 30,
+ "hero": "hero",
+ "leads": {
+  "hero": "#e07a2c",
+  "neighbor": "#2f8fd8"
+ },
+ "allow_no_face": [
+  [
+   30,
+   61,
+   "S2 the storm rolls in"
+  ],
+  [
+   61,
+   110,
+   "S3 the dive through the vent"
+  ],
+  [
+   314,
+   346,
+   "S8 slice, the hero tiny by the fire"
+  ],
+  [
+   346,
+   388,
+   "S9 insert: the roll stack"
+  ],
+  [
+   589,
+   643,
+   "S14 insert: the spiders"
+  ],
+  [
+   643,
+   733,
+   "S15 aerial: snow on every roof"
+  ],
+  [
+   1021,
+   1065,
+   "S20 insert: the icicles"
+  ],
+  [
+   1288,
+   1558,
+   "S25-S27 cutaway slice (neighbor tiny)"
+  ],
+  [
+   1710,
+   1765,
+   "S31 wide at dusk"
+  ],
+  [
+   1800,
+   1846,
+   "S33 the gutter bends"
+  ],
+  [
+   1846,
+   1880,
+   "S34 payoff"
+  ]
+ ],
+ "hook": {
+  "act_tags": [
+   "fan",
+   "cold air"
+  ],
+  "danger_tags": [
+   "storm"
+  ],
+  "act_by_s": 0.5,
+  "danger_by_s": 3.0
+ },
+ "payoff": {
+  "range": [
+   1800,
+   1880
+  ],
+  "event_tags": [
+   "ice",
+   "pickup"
+  ]
+ },
+ "quotes": [
+  [
+   7.26,
+   9.12,
+   "neighbor"
+  ],
+  [
+   9.36,
+   11.42,
+   "hero"
+  ],
+  [
+   28.8,
+   30.82,
+   "neighbor"
+  ]
+ ]
+}
